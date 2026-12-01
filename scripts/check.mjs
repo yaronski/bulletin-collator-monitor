@@ -33,6 +33,7 @@ import { readFileSync, writeFileSync, existsSync } from 'fs';
 import { createHash } from 'crypto';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
+import { scanDeposits, DEFAULT_INDICES } from './deposits.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const ROOT = join(dirname(__filename), '..');
@@ -187,6 +188,7 @@ const KEY_CANDIDATELIST = storageKey('CollatorSelection', 'CandidateList');
 // fallback for older runtimes still using the 'Candidates' item
 const KEY_CANDIDATES = storageKey('CollatorSelection', 'Candidates');
 const KEY_INVULN = storageKey('CollatorSelection', 'Invulnerables');
+const KEY_EVENTS = storageKey('System', 'Events');
 const KEY_AURA_AUTHORITIES = storageKey('Aura', 'Authorities');
 const KEY_QUEUED_KEYS = storageKey('Session', 'QueuedKeys');
 
@@ -298,6 +300,10 @@ async function rpc(url, method, params, tries = 3) {
 
 // ── Telegram ───────────────────────────────────────────────────────────────
 async function sendTelegram(message) {
+  if (process.env.TELEGRAM_DRY_RUN) {
+    console.log('  [Telegram dry-run]\n' + message.split('\n').map((l) => '    ' + l).join('\n'));
+    return;
+  }
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatIds = process.env.TELEGRAM_CHAT_ID?.split(',').map((s) => s.trim()).filter(Boolean);
   if (!token || !chatIds?.length) {
@@ -317,6 +323,30 @@ async function sendTelegram(message) {
       console.error('  [Telegram] Error:', err.message);
     }
   }
+}
+
+// ── Deposit formatting ─────────────────────────────────────────────────────
+// Asset Hub asset ids (USDT is 1984 on both Polkadot and Kusama Asset Hub).
+const ASSET_META = { 1984: { symbol: 'USDT', decimals: 6 } };
+const NATIVE_META = {
+  kusama: { symbol: 'KSM', decimals: 12 },
+  polkadot: { symbol: 'DOT', decimals: 12 },
+  other: { symbol: 'UNIT', decimals: 12 },
+};
+function formatUnits(amount, decimals) {
+  const s = amount.toString().padStart(decimals + 1, '0');
+  const whole = s.slice(0, -decimals).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  const frac = decimals ? s.slice(-decimals).replace(/0+$/, '') : '';
+  return frac ? `${whole}.${frac}` : whole;
+}
+function describeDeposit(d, flavor, chainLabel) {
+  const meta = d.kind === 'asset' ? (ASSET_META[d.assetId] || { symbol: `asset #${d.assetId}`, decimals: 0 }) : NATIVE_META[relayOf(chainLabel)];
+  const from = d.from ? `from ${ss58Encode(d.from, flavor)}` : 'minted';
+  return `${meta.symbol} ${formatUnits(d.amount, meta.decimals)} ${from}`;
+}
+function depositAlertText(label, chainLabel, address, deposits, flavor) {
+  const lines = deposits.map((d) => `${describeDeposit(d, flavor, chainLabel)} (block ${d.block})`);
+  return `Deposit received\n\n<b>${label}</b> (${chainLabel})\n<code>${address}</code>\n${lines.join('\n')}`;
 }
 
 // ── Telemetry feed session ─────────────────────────────────────────────────
@@ -527,9 +557,51 @@ async function main() {
     }
   }
 
-  // ── Evaluate ──────────────────────────────────────────────────────────────
+  // ── Incoming transfers: scan finalized blocks since the last run ─────────
+  // Resumes at prev.chains[label].lastScannedBlock + 1 (first run: last
+  // DEPOSIT_SCAN_FIRST blocks). Reports balances.Transfer to the watched
+  // address (native token) and assets.Transferred/Issued for the asset ids in
+  // depositAssets. Reward payouts are not Transfer events, so they stay silent.
   const statusPath = join(ROOT, 'status.json');
   const prev = existsSync(statusPath) ? readJSON(statusPath) : { nodes: {} };
+  const depositAssets = { 'Polkadot Asset Hub': [1984], 'Kusama Asset Hub': [1984], ...(envConfig?.depositAssets || fileConfig.depositAssets || {}) };
+  const DEPOSIT_SCAN_FIRST = Number(process.env.DEPOSIT_SCAN_FIRST) || 50;
+  const DEPOSIT_SCAN_MAX = Number(process.env.DEPOSIT_SCAN_MAX) || 2000;
+  const DEPOSIT_SCAN_BUDGET_MS = Number(process.env.DEPOSIT_SCAN_BUDGET_MS) || 150_000;
+  const depositChains = new Map(); // chain label -> { scan } | { scan: null, error }
+  for (const label of new Set(addressWatch.filter((n) => n._raw).map((n) => String(n.chain).trim()))) {
+    const r = rpcChains.get(label);
+    if (!r || r.error || !r.url) continue;
+    const targets = addressWatch.filter((n) => String(n.chain).trim() === label && n._raw).map((n) => Buffer.from(n._raw.replace(/^0x/, ''), 'hex'));
+    try {
+      const finHash = await rpc(r.url, 'chain_getFinalizedHead', []);
+      const finHeader = await rpc(r.url, 'chain_getHeader', [finHash]);
+      const finalized = parseInt(finHeader.number, 16);
+      const lastScanned = prev.chains?.[label]?.lastScannedBlock ?? null;
+      let from = lastScanned != null ? lastScanned + 1 : Math.max(0, finalized - DEPOSIT_SCAN_FIRST);
+      if (finalized - from >= DEPOSIT_SCAN_MAX) {
+        console.log(`\nDeposit scan ${label}: gap of ${finalized - from} blocks exceeds ${DEPOSIT_SCAN_MAX}, scanning only the last ${DEPOSIT_SCAN_MAX}`);
+        from = finalized - DEPOSIT_SCAN_MAX + 1;
+      }
+      console.log(`\nDeposit scan: ${label} blocks ${from}..${finalized} (${finalized - from + 1} blocks, ${targets.length} address(es))`);
+      const scan = await scanDeposits({
+        rpc, url: r.url, eventsKey: KEY_EVENTS, targets, indices: DEFAULT_INDICES,
+        assetIds: depositAssets[label] || [], fromBlock: from, toBlock: finalized, budgetMs: DEPOSIT_SCAN_BUDGET_MS,
+      });
+      const total = [...scan.deposits.values()].reduce((n, l) => n + l.length, 0);
+      console.log(`  ✓ scanned ${scan.blocks} blocks (${scan.from}..${scan.to})${scan.truncated ? ', budget exhausted' : ''}${scan.error ? `, stopped: ${scan.error}` : ''} — ${total} deposit(s), transfer patterns native=${scan.nativePatterns} assets=${scan.assetPatterns}`);
+      if (!scan.nativePatterns && scan.blocks >= 200 && !/People/i.test(label)) {
+        console.log('  ⚠ no balances.Transfer pattern in the window — pallet index may have changed (runtime upgrade?)');
+      }
+      depositChains.set(label, { scan });
+    } catch (e) {
+      const err = String(e.message || e).slice(0, 100);
+      console.log(`  ✗ Deposit scan ${label}: ${err}`);
+      depositChains.set(label, { scan: null, error: err });
+    }
+  }
+
+  // ── Evaluate ──────────────────────────────────────────────────────────────
   const now = new Date().toISOString();
 
   const next = {
@@ -585,6 +657,17 @@ async function main() {
       entry.activeSet = activeSet;
       entry.invulnerableSet = invulnSet;
       entry.candidateSet = candSet;
+    }
+    entry.lastScannedBlock = prev.chains?.[label]?.lastScannedBlock ?? null;
+    const ds = depositChains.get(label);
+    if (ds?.scan) {
+      entry.lastScannedBlock = ds.scan.to;
+      entry.depositScan = {
+        from: ds.scan.from, to: ds.scan.to, blocks: ds.scan.blocks, truncated: ds.scan.truncated, error: ds.scan.error,
+        nativePatterns: ds.scan.nativePatterns, assetPatterns: ds.scan.assetPatterns,
+      };
+    } else if (ds) {
+      entry.depositScan = { error: ds.error };
     }
     next.chains[label] = entry;
   }
@@ -651,6 +734,11 @@ async function main() {
       }
     }
 
+    // deposits found in this run's block window (null scan = chain not scanned this run)
+    const dscan = chainLabel ? depositChains.get(chainLabel) : null;
+    const deposits = cfg._raw && dscan?.scan ? (dscan.scan.deposits.get(cfg._raw) || []) : [];
+    const flavor = relayOf(chainLabel) === 'kusama' ? 2 : relayOf(chainLabel) === 'polkadot' ? 0 : 42;
+
     // ── statuses & alerts ──────────────────────────────────────────────────
     let statusText;
     if (cfg.peerId || cfg.name) {
@@ -685,7 +773,12 @@ async function main() {
     if (rpcErr) console.log(`    ✗ on-chain: ${rpcErr}`);
     if (chainStatus) console.log(`    on-chain: ${chainStatus}${invulnerable ? ' (invulnerable)' : ''}${deposit != null ? ` deposit=${deposit}` : ''}`);
     if (authorship) console.log(`    authorship: ${authorship.authored}/${authorship.window} blocks in window${authorship.lastAuthoredBlock !== null ? `, last own #${authorship.lastAuthoredBlock} (${authorship.headBlock - authorship.lastAuthoredBlock} back)` : ' (none attributed)'}`);
+    for (const d of deposits) console.log(`    deposit: ${describeDeposit(d, flavor, chainLabel)} in block #${d.block}`);
+    if (dscan && !dscan.scan && dscan.error) console.log(`    – deposit scan failed: ${dscan.error}`);
 
+    if (alertsOn && deposits.length) {
+      await sendTelegram(depositAlertText(displayLabel, chainLabel, cfg.address, deposits, flavor));
+    }
     if (alertsOn && triggerOfflineAlert) {
       await sendTelegram(
         `🚨 <b>Collator offline</b>\n\n<b>${displayLabel}</b>\n<code>${cfg.peerId || cfg.name}</code>\n` +
@@ -738,6 +831,12 @@ async function main() {
       invulnerable: invulnerable || null,
       deposit: deposit != null ? deposit.toString() : null,
       authorship,
+      deposits: deposits.map((d) => ({ ...d, amount: d.amount.toString() })),
+      lastDepositAt: deposits.length ? now : (p.lastDepositAt ?? null),
+      lastDepositBlock: deposits.length ? deposits[deposits.length - 1].block : (p.lastDepositBlock ?? null),
+      depositScan: dscan?.scan
+        ? { from: dscan.scan.from, to: dscan.scan.to, blocks: dscan.scan.blocks, truncated: dscan.scan.truncated, error: dscan.scan.error }
+        : (dscan ? { error: dscan.error } : null),
       consecutiveOffline,
       consecutiveMissing,
       alertedOffline: alertsOn && telemetryOffline ? (triggerOfflineAlert || wasAlertedOffline) : false,

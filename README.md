@@ -24,6 +24,7 @@ GitHub Actions (every 2 hours)
        ├─ matches nodes by PeerID or display name
        ├─ detects offline transitions (alerts on first missed check by default)
        ├─ sends  Telegram alert on transition
+       ├─ scans finalized blocks since last run for incoming transfers (native + USDT) — alerts per deposit
        └─ writes status.json              (PeerIDs truncated, committed to repo)
 
 GitHub Pages
@@ -51,6 +52,19 @@ A node counts as **offline** only if it does not appear in its chain's feed at t
 | (RPC error) | Endpoint unreachable | no alert (offline counting paused) |
 
 Relay chains (Polkadot/Kusama): the set is era-based and huge (600/700), so addresses there are display-only — `active`/`standby`, no missing-alerts. System parachains: `missing` means your bond left the candidate list — that alerts.
+
+**Incoming transfers (deposits)** — every run also scans the finalized blocks since the previous run (`chains.<label>.lastScannedBlock` in status.json; first run: last 50 blocks) for transfers *to* each watched address: `balances.Transfer` (native KSM/DOT) and, on Asset Hub, `assets.Transferred`/`assets.Issued` for USDT (asset 1984 — override per chain with `"depositAssets": { "Polkadot Asset Hub": [1984] }` in config.json). All hits of one node in one run become a single Telegram message:
+
+```
+Deposit received
+
+ExtraCoin (Polkadot Asset Hub)
+12EXTrrfo9LTbK7ToB5XekXJysjoWCg3SyqgAMaFpXyXHQUF
+USDT 1,500 from 14QKFrBmnhP5xoH1t7nC2q7mssgj671AhzThsGewVj3Ea8Xt (block 23852214)
+DOT 0.1 from 1cG9zmMQZLHgDqnbBG13Pt2Df6PHmBNqG8EYUXQn9EdWa9j (block 23852545)
+```
+
+Reward payouts are not `Transfer` events and stay silent. The scan reads raw `System.Events` bytes and matches the pallet/variant index bytes (verified against chain metadata spec 2006000: Balances = 10, Assets = 50); after a runtime upgrade that reorders pallets it keeps running but matches nothing — `depositScan.nativePatterns` in status.json holds the raw pattern count per window (0 across hundreds of blocks on a busy chain = index changed). Knobs: `DEPOSIT_SCAN_FIRST` (50), `DEPOSIT_SCAN_MAX` (2000), `DEPOSIT_SCAN_BUDGET_MS` (150000), `TELEGRAM_DRY_RUN=1` (print alerts instead of sending). Detection latency = cron interval (2 h at `7 */2 * * *`).
 
 ## Dashboard
 
