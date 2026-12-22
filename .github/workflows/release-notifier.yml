@@ -1,1 +1,75 @@
-bmFtZTogUmVsZWFzZSBub3RpZmllcgoKb246CiAgc2NoZWR1bGU6CiAgICAtIGNyb246ICcxMywyOCw0Myw1OCAqICogKiAqJwogIHdvcmtmbG93X2Rpc3BhdGNoOgogICAgaW5wdXRzOgogICAgICB0ZXN0X21lc3NhZ2U6CiAgICAgICAgZGVzY3JpcHRpb246ICdTZW5kIGEgVGVsZWdyYW0gdGVzdCBtZXNzYWdlIGZpcnN0LCB0aGVuIHJ1biB0aGUgbm9ybWFsIGNoZWNrJwogICAgICAgIHR5cGU6IGJvb2xlYW4KICAgICAgICBkZWZhdWx0OiBmYWxzZQoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHdyaXRlCgpjb25jdXJyZW5jeToKICBncm91cDogcmVsZWFzZS1ub3RpZmllcgogIGNhbmNlbC1pbi1wcm9ncmVzczogZmFsc2UKCmpvYnM6CiAgbm90aWZ5OgogICAgcnVucy1vbjogdWJ1bnR1LWxhdGVzdAogICAgc3RlcHM6CiAgICAgIC0gbmFtZTogQ2hlY2tvdXQKICAgICAgICB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0CgogICAgICAtIG5hbWU6IENoZWNrIHJlbGVhc2Ugc291cmNlcyBhbmQgbm90aWZ5CiAgICAgICAgZW52OgogICAgICAgICAgR0hfVE9LRU46ICR7eyBzZWNyZXRzLkdJVEhVQl9UT0tFTiB9fQogICAgICAgICAgVEVMRUdSQU1fQk9UX1RPS0VOOiAke3sgc2VjcmV0cy5URUxFR1JBTV9CT1RfVE9LRU4gfX0KICAgICAgICAgIFRFTEVHUkFNX0NIQVRfSUQ6ICR7eyBzZWNyZXRzLlRFTEVHUkFNX0NIQVRfSUQgfX0KICAgICAgICAgIFRFU1RfTUVTU0FHRTogJHt7IGlucHV0cy50ZXN0X21lc3NhZ2UgfX0KICAgICAgICBydW46IHwKICAgICAgICAgIGlmIFsgIiRURVNUX01FU1NBR0UiID0gInRydWUiIF07IHRoZW4KICAgICAgICAgICAgcHl0aG9uMyBzY3JpcHRzL3JlbGVhc2Vfbm90aWZpZXIucHkgLS1jb25maWcgcmVsZWFzZS1zb3VyY2VzLmpzb24gLS1zdGF0ZSByZWxlYXNlLW5vdGlmaWVyLXN0YXRlLmpzb24gLS10ZXN0LW1lc3NhZ2UKICAgICAgICAgIGVsc2UKICAgICAgICAgICAgcHl0aG9uMyBzY3JpcHRzL3JlbGVhc2Vfbm90aWZpZXIucHkgLS1jb25maWcgcmVsZWFzZS1zb3VyY2VzLmpzb24gLS1zdGF0ZSByZWxlYXNlLW5vdGlmaWVyLXN0YXRlLmpzb24KICAgICAgICAgIGZpCgogICAgICAtIG5hbWU6IENvbW1pdCBzdGF0ZQogICAgICAgIGlmOiBhbHdheXMoKQogICAgICAgIHJ1bjogfAogICAgICAgICAgaWYgZ2l0IGRpZmYgLS1xdWlldDsgdGhlbgogICAgICAgICAgICBlY2hvICJubyBzdGF0ZSBjaGFuZ2UiCiAgICAgICAgICAgIGV4aXQgMAogICAgICAgICAgZmkKICAgICAgICAgIGdpdCBjb25maWcgdXNlci5uYW1lICAiZ2l0aHViLWFjdGlvbnNbYm90XSIKICAgICAgICAgIGdpdCBjb25maWcgdXNlci5lbWFpbCAiZ2l0aHViLWFjdGlvbnNbYm90XUB1c2Vycy5ub3JlcGx5LmdpdGh1Yi5jb20iCiAgICAgICAgICBnaXQgYWRkIHJlbGVhc2Utbm90aWZpZXItc3RhdGUuanNvbgogICAgICAgICAgZ2l0IGNvbW1pdCAtbSAiY2hvcmU6IHJlbGVhc2Utbm90aWZpZXIgc3RhdGUgW3NraXAgY2ldIgogICAgICAgICAgZm9yIGkgaW4gMSAyIDMgNCA1OyBkbwogICAgICAgICAgICBpZiBnaXQgcHVzaDsgdGhlbgogICAgICAgICAgICAgIGV4aXQgMAogICAgICAgICAgICBmaQogICAgICAgICAgICBlY2hvICJwdXNoIHJlamVjdGVkIChhdHRlbXB0ICRpKSwgcmViYXNlIGFuZCByZXRyeSIKICAgICAgICAgICAgaWYgISBnaXQgcHVsbCAtLXJlYmFzZSBvcmlnaW4gbWFpbjsgdGhlbgogICAgICAgICAgICAgIGdpdCBjaGVja291dCAtLXRoZWlycyByZWxlYXNlLW5vdGlmaWVyLXN0YXRlLmpzb24KICAgICAgICAgICAgICBnaXQgYWRkIHJlbGVhc2Utbm90aWZpZXItc3RhdGUuanNvbgogICAgICAgICAgICAgIGdpdCAtYyBjb3JlLmVkaXRvcj10cnVlIHJlYmFzZSAtLWNvbnRpbnVlCiAgICAgICAgICAgIGZpCiAgICAgICAgICAgIHNsZWVwICQoKGkgKiA1KSkKICAgICAgICAgIGRvbmUKICAgICAgICAgIGV4aXQgMQoKICAgICAgLSBuYW1lOiBSZXBvcnQgZmFpbGVkIHJ1bgogICAgICAgIGlmOiBmYWlsdXJlKCkKICAgICAgICBlbnY6CiAgICAgICAgICBURUxFR1JBTV9CT1RfVE9LRU46ICR7eyBzZWNyZXRzLlRFTEVHUkFNX0JPVF9UT0tFTiB9fQogICAgICAgICAgVEVMRUdSQU1fQ0hBVF9JRDogJHt7IHNlY3JldHMuVEVMRUdSQU1fQ0hBVF9JRCB9fQogICAgICAgIHJ1bjogfAogICAgICAgICAgY3VybCAtc1MgLVggUE9TVCAiaHR0cHM6Ly9hcGkudGVsZWdyYW0ub3JnL2JvdCRURUxFR1JBTV9CT1RfVE9LRU4vc2VuZE1lc3NhZ2UiIFwKICAgICAgICAgICAgLS1kYXRhLXVybGVuY29kZSAiY2hhdF9pZD0kVEVMRUdSQU1fQ0hBVF9JRCIgXAogICAgICAgICAgICAtLWRhdGEtdXJsZW5jb2RlICJ0ZXh0PXJlbGVhc2Utbm90aWZpZXIgcnVuIEZBSUxFRDogJEdJVEhVQl9TRVJWRVJfVVJMLyRHSVRIVUJfUkVQT1NJVE9SWS9hY3Rpb25zL3J1bnMvJEdJVEhVQl9SVU5fSUQiIFwKICAgICAgICAgICAgLS1kYXRhLXVybGVuY29kZSAiZGlzYWJsZV93ZWJfcGFnZV9wcmV2aWV3PXRydWUiIFwKICAgICAgICAgICAgfCBqcSAtZSAnLm9rJwo=
+name: Release notifier
+
+on:
+  schedule:
+    - cron: '13,28,43,58 * * * *'
+  workflow_dispatch:
+    inputs:
+      test_message:
+        description: 'Send a Telegram test message first, then run the normal check'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-notifier
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check release sources and notify
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TEST_MESSAGE: ${{ inputs.test_message }}
+        run: |
+          if [ "$TEST_MESSAGE" = "true" ]; then
+            python3 scripts/release_notifier.py --config release-sources.json --state release-notifier-state.json --test-message
+          else
+            python3 scripts/release_notifier.py --config release-sources.json --state release-notifier-state.json
+          fi
+
+      - name: Commit state
+        if: always()
+        run: |
+          if git diff --quiet; then
+            echo "no state change"
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add release-notifier-state.json
+          git commit -m "chore: release-notifier state [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then
+              exit 0
+            fi
+            echo "push rejected (attempt $i), rebase and retry"
+            if ! git pull --rebase origin main; then
+              git checkout --theirs release-notifier-state.json
+              git add release-notifier-state.json
+              git -c core.editor=true rebase --continue
+            fi
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Report failed run
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -sS -X POST "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
+            --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
+            --data-urlencode "text=release-notifier run FAILED: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            --data-urlencode "disable_web_page_preview=true" \
+            | jq -e '.ok'

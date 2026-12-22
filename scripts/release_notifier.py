@@ -1,1 +1,212 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJOb3RpZnkgb24gbmV3IHN0YWJsZSBub2RlLWJpbmFyeSByZWxlYXNlcyBvZiBjb25maWd1cmVkIEdpdEh1YiByZXBvcy4KCkEgcmVsZWFzZSBxdWFsaWZpZXMgZm9yIGEgbm90aWZpY2F0aW9uIHdoZW4gQUxMIGhvbGQ6CiAgZHJhZnQgPT0gZmFsc2UsIHByZXJlbGVhc2UgPT0gZmFsc2UsIHRhZyBub3QgbWF0Y2hpbmcgInRhZ19leGNsdWRlIiwKICBhdCBsZWFzdCBvbmUgYXNzZXQgbWF0Y2hpbmcgb25lIG9mIHRoZSAiYXNzZXRzIiByZWdleGVzLAogIHB1Ymxpc2hlZF9hdCBuZXdlciB0aGFuIHRoZSBwZXItcmVwbyB3YXRlcm1hcmsuCgpBc3NldC1sZXNzIHN0YWJsZSByZWxlYXNlcyAocnVudGltZS1vbmx5IFdBU00sIGNyYXRlcy1vbmx5IHBhdGNoZXMpIG5ldmVyCm5vdGlmeS4gVGhleSBob2xkIHRoZSB3YXRlcm1hcmsgZm9yIFBFTkRJTkdfSE9VUlMgKGFzc2V0cyBtYXkgc3RpbGwgYmUKdXBsb2FkaW5nKSBhbmQgYXJlIHRoZW4gc2tpcHBlZC4gUmVsZWFzZXMgeW91bmdlciB0aGFuIE1JTl9BR0VfTUlOVVRFUyBhcmUKbGVmdCBhbG9uZSBlbnRpcmVseS4KClN0YXRlIGZpbGU6IHsib3duZXIvcmVwbyI6ICIyMDI2LTEyLTIxVDA5OjAwOjE3WiJ9ICh3YXRlcm1hcmsgcGVyIHJlcG8pLgpSZXBvcyBtaXNzaW5nIGZyb20gdGhlIHN0YXRlIGZpbGUgYXJlIHNlZWRlZDogd2F0ZXJtYXJrIHNldCwgbm8gbm90aWZpY2F0aW9uLgoKRXhpdCBjb2RlczogMCBvaywgMSBvbiBBUEkgb3IgVGVsZWdyYW0gZmFpbHVyZS4gU3RhdGUgaXMgc3RpbGwgd3JpdHRlbiBmb3IKcmVwb3Mgd2hvc2Ugbm90aWZpY2F0aW9ucyB3ZXJlIGRlbGl2ZXJlZCwgc28gbm90aGluZyBpcyByZS1zZW50LgoiIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgcmUKaW1wb3J0IHN5cwppbXBvcnQgdXJsbGliLmVycm9yCmltcG9ydCB1cmxsaWIucGFyc2UKaW1wb3J0IHVybGxpYi5yZXF1ZXN0CmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lLCB0aW1lZGVsdGEsIHRpbWV6b25lCgpBUEkgPSAiaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbSIKTUlOX0FHRV9NSU5VVEVTID0gMTAKUEVORElOR19IT1VSUyA9IDYKUEVSX1BBR0UgPSAzMApFUE9DSCA9IGRhdGV0aW1lKDE5NzAsIDEsIDEsIHR6aW5mbz10aW1lem9uZS51dGMpCgoKZGVmIHBhcnNlX3RzKHZhbHVlKToKICAgIHJldHVybiBkYXRldGltZS5mcm9taXNvZm9ybWF0KHZhbHVlLnJlcGxhY2UoIloiLCAiKzAwOjAwIikpCgoKZGVmIGZtdF90cyh2YWx1ZSk6CiAgICByZXR1cm4gdmFsdWUuYXN0aW1lem9uZSh0aW1lem9uZS51dGMpLnN0cmZ0aW1lKCIlWS0lbS0lZFQlSDolTTolU1oiKQoKCmRlZiBnaF9nZXQocGF0aCwgdG9rZW4pOgogICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdChBUEkgKyBwYXRoLCBoZWFkZXJzPXsKICAgICAgICAiQWNjZXB0IjogImFwcGxpY2F0aW9uL3ZuZC5naXRodWIranNvbiIsCiAgICAgICAgIlVzZXItQWdlbnQiOiAicmVsZWFzZS1ub3RpZmllciIsCiAgICAgICAgIlgtR2l0SHViLUFwaS1WZXJzaW9uIjogIjIwMjItMTEtMjgiLAogICAgfSkKICAgIGlmIHRva2VuOgogICAgICAgIHJlcS5hZGRfaGVhZGVyKCJBdXRob3JpemF0aW9uIiwgIkJlYXJlciAiICsgdG9rZW4pCiAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTMwKSBhcyByZXNwOgogICAgICAgIHJldHVybiBqc29uLmxvYWQocmVzcCkKCgpkZWYgdGVsZWdyYW1fc2VuZCh0b2tlbiwgY2hhdF9pZCwgdGV4dCk6CiAgICBkYXRhID0gdXJsbGliLnBhcnNlLnVybGVuY29kZSh7CiAgICAgICAgImNoYXRfaWQiOiBjaGF0X2lkLAogICAgICAgICJ0ZXh0IjogdGV4dCwKICAgICAgICAiZGlzYWJsZV93ZWJfcGFnZV9wcmV2aWV3IjogInRydWUiLAogICAgfSkuZW5jb2RlKCkKICAgIHJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QoCiAgICAgICAgImh0dHBzOi8vYXBpLnRlbGVncmFtLm9yZy9ib3Qlcy9zZW5kTWVzc2FnZSIgJSB0b2tlbiwgZGF0YT1kYXRhKQogICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0zMCkgYXMgcmVzcDoKICAgICAgICBib2R5ID0ganNvbi5sb2FkKHJlc3ApCiAgICBpZiBub3QgYm9keS5nZXQoIm9rIik6CiAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCJ0ZWxlZ3JhbSByZXR1cm5lZCBvaz1mYWxzZTogJXMiICUgYm9keSkKICAgIHJldHVybiBib2R5LmdldCgicmVzdWx0Iiwge30pLmdldCgibWVzc2FnZV9pZCIpCgoKZGVmIGFzc2V0X21hdGNoKG5hbWVzLCBwYXR0ZXJucyk6CiAgICBmb3VuZCA9IFtdCiAgICBmb3IgbmFtZSBpbiBuYW1lczoKICAgICAgICBpZiBhbnkocmUuc2VhcmNoKHAsIG5hbWUpIGZvciBwIGluIHBhdHRlcm5zKToKICAgICAgICAgICAgZm91bmQuYXBwZW5kKG5hbWUpCiAgICByZXR1cm4gZm91bmQKCgpkZWYgZm9ybWF0X21lc3NhZ2Uoc291cmNlLCByZWwsIGFzc2V0cyk6CiAgICByZXBvID0gc291cmNlWyJyZXBvIl0KICAgIGxpbmVzID0gWwogICAgICAgICJOZXcgc3RhYmxlIG5vZGUgcmVsZWFzZSIsCiAgICAgICAgIiVzICglcykiICUgKHNvdXJjZS5nZXQoImxhYmVsIiwgcmVwbyksIHJlcG8pLAogICAgICAgICJUYWc6ICVzIiAlIHJlbFsidGFnX25hbWUiXSwKICAgICAgICAiUHVibGlzaGVkOiAlcyIgJSByZWxbInB1Ymxpc2hlZF9hdCJdLAogICAgICAgICJCaW5hcmllczogJXMiICUgIiwgIi5qb2luKGFzc2V0cyksCiAgICBdCiAgICBpZiBzb3VyY2UuZ2V0KCJub3RlIik6CiAgICAgICAgbGluZXMuYXBwZW5kKCJOb3RlOiAlcyIgJSBzb3VyY2VbIm5vdGUiXSkKICAgIGxpbmVzLmFwcGVuZChyZWxbImh0bWxfdXJsIl0pCiAgICByZXR1cm4gIlxuIi5qb2luKGxpbmVzKQoKCmRlZiBldmFsdWF0ZShzb3VyY2UsIHdhdGVybWFyaywgbm93LCB0b2tlbik6CiAgICBwYXR0ZXJucyA9IHNvdXJjZS5nZXQoImFzc2V0cyIsIFtdKQogICAgZXhjbHVkZSA9IHNvdXJjZS5nZXQoInRhZ19leGNsdWRlIikgb3IgTm9uZQogICAgcmVsZWFzZXMgPSBnaF9nZXQoIi9yZXBvcy8lcy9yZWxlYXNlcz9wZXJfcGFnZT0lZCIgJSAoc291cmNlWyJyZXBvIl0sIFBFUl9QQUdFKSwgdG9rZW4pCiAgICBtZXNzYWdlcyA9IFtdCiAgICBuZXdfd20gPSB3YXRlcm1hcmsKICAgIGZvciByZWwgaW4gc29ydGVkKHJlbGVhc2VzLCBrZXk9bGFtYmRhIHI6IHBhcnNlX3RzKHJbInB1Ymxpc2hlZF9hdCJdKSBpZiByWyJwdWJsaXNoZWRfYXQiXSBlbHNlIEVQT0NIKToKICAgICAgICBpZiByZWxbImRyYWZ0Il0gb3Igbm90IHJlbFsicHVibGlzaGVkX2F0Il06CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgcHViID0gcGFyc2VfdHMocmVsWyJwdWJsaXNoZWRfYXQiXSkKICAgICAgICBhZ2UgPSBub3cgLSBwdWIKICAgICAgICBpZiBhZ2UgPCB0aW1lZGVsdGEobWludXRlcz1NSU5fQUdFX01JTlVURVMpOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGFzc2V0cyA9IGFzc2V0X21hdGNoKFthWyJuYW1lIl0gZm9yIGEgaW4gcmVsWyJhc3NldHMiXV0sIHBhdHRlcm5zKQogICAgICAgIGV4Y2x1ZGVkID0gYm9vbChleGNsdWRlIGFuZCByZS5zZWFyY2goZXhjbHVkZSwgcmVsWyJ0YWdfbmFtZSJdKSkKICAgICAgICBxdWFsaWZpZXMgPSBub3QgcmVsWyJwcmVyZWxlYXNlIl0gYW5kIG5vdCBleGNsdWRlZCBhbmQgYm9vbChhc3NldHMpCiAgICAgICAgaWYgd2F0ZXJtYXJrIGlzIG5vdCBOb25lIGFuZCBxdWFsaWZpZXMgYW5kIHB1YiA+IHdhdGVybWFyazoKICAgICAgICAgICAgbWVzc2FnZXMuYXBwZW5kKChwdWIsIGZvcm1hdF9tZXNzYWdlKHNvdXJjZSwgcmVsLCBhc3NldHMpKSkKICAgICAgICBpZiByZWxbInByZXJlbGVhc2UiXSBvciBleGNsdWRlZCBvciBhc3NldHMgb3IgYWdlID49IHRpbWVkZWx0YShob3Vycz1QRU5ESU5HX0hPVVJTKToKICAgICAgICAgICAgaWYgbmV3X3dtIGlzIE5vbmUgb3IgcHViID4gbmV3X3dtOgogICAgICAgICAgICAgICAgbmV3X3dtID0gcHViCiAgICByZXR1cm4gbWVzc2FnZXMsIG5ld193bQoKCmRlZiBzZW5kX3Rlc3RfbWVzc2FnZShzb3VyY2VzLCBzdGF0ZSwgdGdfdG9rZW4sIHRnX2NoYXQpOgogICAgdGV4dCA9ICJcbiIuam9pbihbCiAgICAgICAgInJlbGVhc2Utbm90aWZpZXI6IFRlbGVncmFtIHBhdGggT0siLAogICAgICAgICJTb3VyY2VzOiAlcyIgJSAiLCAiLmpvaW4oc1sicmVwbyJdIGZvciBzIGluIHNvdXJjZXMpLAogICAgICAgICJTdGF0ZTogJXMiICUgKCIsICIuam9pbigiJXM9JXMiICUgKGssIHYpIGZvciBrLCB2IGluIHNvcnRlZChzdGF0ZS5pdGVtcygpKSkgb3IgIm5vdCBzZWVkZWQgeWV0IiksCiAgICBdKQogICAgbWVzc2FnZV9pZCA9IHRlbGVncmFtX3NlbmQodGdfdG9rZW4sIHRnX2NoYXQsIHRleHQpCiAgICBwcmludCgiVEVTVCBNRVNTQUdFIFNFTlQsIG1lc3NhZ2VfaWQ9JXMiICUgbWVzc2FnZV9pZCkKCgpkZWYgbWFpbigpOgogICAgYXAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fLCBmb3JtYXR0ZXJfY2xhc3M9YXJncGFyc2UuUmF3RGVzY3JpcHRpb25IZWxwRm9ybWF0dGVyKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLWNvbmZpZyIsIHJlcXVpcmVkPVRydWUsIGhlbHA9IkpTT04gbGlzdCBvZiByZWxlYXNlIHNvdXJjZXMiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLXN0YXRlIiwgcmVxdWlyZWQ9VHJ1ZSwgaGVscD0iSlNPTiBzdGF0ZSBmaWxlIHdpdGggcGVyLXJlcG8gd2F0ZXJtYXJrcyIpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tZHJ5LXJ1biIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsIGhlbHA9InByaW50IG1lc3NhZ2VzLCBubyBUZWxlZ3JhbSwgbm8gc3RhdGUgd3JpdGUiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLW5vLXRlbGVncmFtIiwgYWN0aW9uPSJzdG9yZV90cnVlIiwgaGVscD0icHJpbnQgbWVzc2FnZXMgYW5kIHdyaXRlIHN0YXRlLCBidXQgZG8gbm90IHNlbmQiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLXRlc3QtbWVzc2FnZSIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsIGhlbHA9InNlbmQgYSBUZWxlZ3JhbSB0ZXN0IG1lc3NhZ2UgZmlyc3QsIHRoZW4gcnVuIG5vcm1hbGx5IikKICAgIGFyZ3MgPSBhcC5wYXJzZV9hcmdzKCkKCiAgICB3aXRoIG9wZW4oYXJncy5jb25maWcpIGFzIGY6CiAgICAgICAgc291cmNlcyA9IGpzb24ubG9hZChmKQogICAgc3RhdGUgPSB7fQogICAgaWYgb3MucGF0aC5leGlzdHMoYXJncy5zdGF0ZSk6CiAgICAgICAgd2l0aCBvcGVuKGFyZ3Muc3RhdGUpIGFzIGY6CiAgICAgICAgICAgIHN0YXRlID0ganNvbi5sb2FkKGYpCgogICAgZ2hfdG9rZW4gPSBvcy5lbnZpcm9uLmdldCgiR0hfVE9LRU4iLCAiIikKICAgIHRnX3Rva2VuID0gb3MuZW52aXJvbi5nZXQoIlRFTEVHUkFNX0JPVF9UT0tFTiIsICIiKQogICAgdGdfY2hhdCA9IG9zLmVudmlyb24uZ2V0KCJURUxFR1JBTV9DSEFUX0lEIiwgIiIpCiAgICBub3cgPSBkYXRldGltZS5ub3codGltZXpvbmUudXRjKQogICAgZmFpbGVkID0gRmFsc2UKICAgIHN1bW1hcnkgPSBbXQoKICAgIGlmIGFyZ3MudGVzdF9tZXNzYWdlOgogICAgICAgIHRyeToKICAgICAgICAgICAgc2VuZF90ZXN0X21lc3NhZ2Uoc291cmNlcywgc3RhdGUsIHRnX3Rva2VuLCB0Z19jaGF0KQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOgogICAgICAgICAgICBwcmludCgiVEVTVCBNRVNTQUdFIEZBSUxFRDogJXMiICUgZXhjKQogICAgICAgICAgICByZXR1cm4gMQoKICAgIGZvciBzb3VyY2UgaW4gc291cmNlczoKICAgICAgICByZXBvID0gc291cmNlWyJyZXBvIl0KICAgICAgICB3YXRlcm1hcmsgPSBwYXJzZV90cyhzdGF0ZVtyZXBvXSkgaWYgc3RhdGUuZ2V0KHJlcG8pIGVsc2UgTm9uZQogICAgICAgIHRyeToKICAgICAgICAgICAgbWVzc2FnZXMsIG5ld193bSA9IGV2YWx1YXRlKHNvdXJjZSwgd2F0ZXJtYXJrLCBub3csIGdoX3Rva2VuKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOgogICAgICAgICAgICBzdW1tYXJ5LmFwcGVuZCgiJXM6IEVSUk9SICVzIiAlIChyZXBvLCBleGMpKQogICAgICAgICAgICBmYWlsZWQgPSBUcnVlCiAgICAgICAgICAgIGNvbnRpbnVlCgogICAgICAgIGlmIHdhdGVybWFyayBpcyBOb25lOgogICAgICAgICAgICBzdGF0ZVtyZXBvXSA9IGZtdF90cyhuZXdfd20pIGlmIG5ld193bSBlbHNlIGZtdF90cyhFUE9DSCkKICAgICAgICAgICAgc3VtbWFyeS5hcHBlbmQoIiVzOiBzZWVkZWQsIHdhdGVybWFyaz0lcyIgJSAocmVwbywgc3RhdGVbcmVwb10pKQogICAgICAgICAgICBjb250aW51ZQoKICAgICAgICByZXBvX2ZhaWxlZCA9IEZhbHNlCiAgICAgICAgZGVsaXZlcmVkX3dtID0gTm9uZQogICAgICAgIHNlbmRpbmcgPSBub3QgKGFyZ3MuZHJ5X3J1biBvciBhcmdzLm5vX3RlbGVncmFtKQogICAgICAgIGZvciBwdWIsIHRleHQgaW4gbWVzc2FnZXM6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIG1lc3NhZ2VfaWQgPSB0ZWxlZ3JhbV9zZW5kKHRnX3Rva2VuLCB0Z19jaGF0LCB0ZXh0KSBpZiBzZW5kaW5nIGVsc2UgTm9uZQogICAgICAgICAgICAgICAgcHJpbnQoIiVzOlxuJXNcbiIgJSAoIlNFTlQgbWVzc2FnZV9pZD0lcyIgJSBtZXNzYWdlX2lkIGlmIHNlbmRpbmcgZWxzZSAiV09VTEQgU0VORCIsIHRleHQpKQogICAgICAgICAgICAgICAgZGVsaXZlcmVkX3dtID0gcHViCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOgogICAgICAgICAgICAgICAgc3VtbWFyeS5hcHBlbmQoIiVzOiBURUxFR1JBTSBFUlJPUiAlcyIgJSAocmVwbywgZXhjKSkKICAgICAgICAgICAgICAgIHJlcG9fZmFpbGVkID0gVHJ1ZQogICAgICAgICAgICAgICAgZmFpbGVkID0gVHJ1ZQogICAgICAgICAgICAgICAgYnJlYWsKCiAgICAgICAgaWYgcmVwb19mYWlsZWQ6CiAgICAgICAgICAgIGZpbmFsX3dtID0gZGVsaXZlcmVkX3dtIG9yIHdhdGVybWFyawogICAgICAgIGVsaWYgbmV3X3dtIGFuZCBuZXdfd20gPiB3YXRlcm1hcms6CiAgICAgICAgICAgIGZpbmFsX3dtID0gbmV3X3dtCiAgICAgICAgZWxzZToKICAgICAgICAgICAgZmluYWxfd20gPSB3YXRlcm1hcmsKICAgICAgICBzdGF0ZVtyZXBvXSA9IGZtdF90cyhmaW5hbF93bSkKICAgICAgICBzdW1tYXJ5LmFwcGVuZCgiJXM6IG5ldz0lZCB3YXRlcm1hcms9JXMlcyIgJSAoCiAgICAgICAgICAgIHJlcG8sIGxlbihtZXNzYWdlcyksIHN0YXRlW3JlcG9dLCAiIFBBUlRJQUwsIHJldHJ5IG5leHQgcnVuIiBpZiByZXBvX2ZhaWxlZCBlbHNlICIiKSkKCiAgICBpZiBhcmdzLmRyeV9ydW46CiAgICAgICAgcHJpbnQoIkRSWSBSVU4sIHN0YXRlIG5vdCB3cml0dGVuLiBTdGF0ZSB3b3VsZCBiZToiKQogICAgICAgIHByaW50KGpzb24uZHVtcHMoc3RhdGUsIGluZGVudD0yLCBzb3J0X2tleXM9VHJ1ZSkpCiAgICBlbHNlOgogICAgICAgIHRtcCA9IGFyZ3Muc3RhdGUgKyAiLnRtcCIKICAgICAgICB3aXRoIG9wZW4odG1wLCAidyIpIGFzIGY6CiAgICAgICAgICAgIGpzb24uZHVtcChzdGF0ZSwgZiwgaW5kZW50PTIsIHNvcnRfa2V5cz1UcnVlKQogICAgICAgICAgICBmLndyaXRlKCJcbiIpCiAgICAgICAgb3MucmVwbGFjZSh0bXAsIGFyZ3Muc3RhdGUpCiAgICBwcmludCgiXG4iLmpvaW4oc3VtbWFyeSkpCiAgICByZXR1cm4gMSBpZiBmYWlsZWQgZWxzZSAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""Notify on new stable node-binary releases of configured GitHub repos.
+
+A release qualifies for a notification when ALL hold:
+  draft == false, prerelease == false, tag not matching "tag_exclude",
+  at least one asset matching one of the "assets" regexes,
+  published_at newer than the per-repo watermark.
+
+Asset-less stable releases (runtime-only WASM, crates-only patches) never
+notify. They hold the watermark for PENDING_HOURS (assets may still be
+uploading) and are then skipped. Releases younger than MIN_AGE_MINUTES are
+left alone entirely.
+
+State file: {"owner/repo": "2026-12-21T09:00:17Z"} (watermark per repo).
+Repos missing from the state file are seeded: watermark set, no notification.
+
+Exit codes: 0 ok, 1 on API or Telegram failure. State is still written for
+repos whose notifications were delivered, so nothing is re-sent.
+"""
+import argparse
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+API = "https://api.github.com"
+MIN_AGE_MINUTES = 10
+PENDING_HOURS = 6
+PER_PAGE = 30
+EPOCH = datetime(1970, 1, 1, tzinfo=timezone.utc)
+
+
+def parse_ts(value):
+    return datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+
+def fmt_ts(value):
+    return value.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def gh_get(path, token):
+    req = urllib.request.Request(API + path, headers={
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "release-notifier",
+        "X-GitHub-Api-Version": "2022-11-28",
+    })
+    if token:
+        req.add_header("Authorization", "Bearer " + token)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.load(resp)
+
+
+def telegram_send(token, chat_id, text):
+    data = urllib.parse.urlencode({
+        "chat_id": chat_id,
+        "text": text,
+        "disable_web_page_preview": "true",
+    }).encode()
+    req = urllib.request.Request(
+        "https://api.telegram.org/bot%s/sendMessage" % token, data=data)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        body = json.load(resp)
+    if not body.get("ok"):
+        raise RuntimeError("telegram returned ok=false: %s" % body)
+    return body.get("result", {}).get("message_id")
+
+
+def asset_match(names, patterns):
+    found = []
+    for name in names:
+        if any(re.search(p, name) for p in patterns):
+            found.append(name)
+    return found
+
+
+def format_message(source, rel, assets):
+    repo = source["repo"]
+    lines = [
+        "New stable node release",
+        "%s (%s)" % (source.get("label", repo), repo),
+        "Tag: %s" % rel["tag_name"],
+        "Published: %s" % rel["published_at"],
+        "Binaries: %s" % ", ".join(assets),
+    ]
+    if source.get("note"):
+        lines.append("Note: %s" % source["note"])
+    lines.append(rel["html_url"])
+    return "\n".join(lines)
+
+
+def evaluate(source, watermark, now, token):
+    patterns = source.get("assets", [])
+    exclude = source.get("tag_exclude") or None
+    releases = gh_get("/repos/%s/releases?per_page=%d" % (source["repo"], PER_PAGE), token)
+    messages = []
+    new_wm = watermark
+    for rel in sorted(releases, key=lambda r: parse_ts(r["published_at"]) if r["published_at"] else EPOCH):
+        if rel["draft"] or not rel["published_at"]:
+            continue
+        pub = parse_ts(rel["published_at"])
+        age = now - pub
+        if age < timedelta(minutes=MIN_AGE_MINUTES):
+            continue
+        assets = asset_match([a["name"] for a in rel["assets"]], patterns)
+        excluded = bool(exclude and re.search(exclude, rel["tag_name"]))
+        qualifies = not rel["prerelease"] and not excluded and bool(assets)
+        if watermark is not None and qualifies and pub > watermark:
+            messages.append((pub, format_message(source, rel, assets)))
+        if rel["prerelease"] or excluded or assets or age >= timedelta(hours=PENDING_HOURS):
+            if new_wm is None or pub > new_wm:
+                new_wm = pub
+    return messages, new_wm
+
+
+def send_test_message(sources, state, tg_token, tg_chat):
+    text = "\n".join([
+        "release-notifier: Telegram path OK",
+        "Sources: %s" % ", ".join(s["repo"] for s in sources),
+        "State: %s" % (", ".join("%s=%s" % (k, v) for k, v in sorted(state.items())) or "not seeded yet"),
+    ])
+    message_id = telegram_send(tg_token, tg_chat, text)
+    print("TEST MESSAGE SENT, message_id=%s" % message_id)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--config", required=True, help="JSON list of release sources")
+    ap.add_argument("--state", required=True, help="JSON state file with per-repo watermarks")
+    ap.add_argument("--dry-run", action="store_true", help="print messages, no Telegram, no state write")
+    ap.add_argument("--no-telegram", action="store_true", help="print messages and write state, but do not send")
+    ap.add_argument("--test-message", action="store_true", help="send a Telegram test message first, then run normally")
+    args = ap.parse_args()
+
+    with open(args.config) as f:
+        sources = json.load(f)
+    state = {}
+    if os.path.exists(args.state):
+        with open(args.state) as f:
+            state = json.load(f)
+
+    gh_token = os.environ.get("GH_TOKEN", "")
+    tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    tg_chat = os.environ.get("TELEGRAM_CHAT_ID", "")
+    now = datetime.now(timezone.utc)
+    failed = False
+    summary = []
+
+    if args.test_message:
+        try:
+            send_test_message(sources, state, tg_token, tg_chat)
+        except Exception as exc:
+            print("TEST MESSAGE FAILED: %s" % exc)
+            return 1
+
+    for source in sources:
+        repo = source["repo"]
+        watermark = parse_ts(state[repo]) if state.get(repo) else None
+        try:
+            messages, new_wm = evaluate(source, watermark, now, gh_token)
+        except Exception as exc:
+            summary.append("%s: ERROR %s" % (repo, exc))
+            failed = True
+            continue
+
+        if watermark is None:
+            state[repo] = fmt_ts(new_wm) if new_wm else fmt_ts(EPOCH)
+            summary.append("%s: seeded, watermark=%s" % (repo, state[repo]))
+            continue
+
+        repo_failed = False
+        delivered_wm = None
+        sending = not (args.dry_run or args.no_telegram)
+        for pub, text in messages:
+            try:
+                message_id = telegram_send(tg_token, tg_chat, text) if sending else None
+                print("%s:\n%s\n" % ("SENT message_id=%s" % message_id if sending else "WOULD SEND", text))
+                delivered_wm = pub
+            except Exception as exc:
+                summary.append("%s: TELEGRAM ERROR %s" % (repo, exc))
+                repo_failed = True
+                failed = True
+                break
+
+        if repo_failed:
+            final_wm = delivered_wm or watermark
+        elif new_wm and new_wm > watermark:
+            final_wm = new_wm
+        else:
+            final_wm = watermark
+        state[repo] = fmt_ts(final_wm)
+        summary.append("%s: new=%d watermark=%s%s" % (
+            repo, len(messages), state[repo], " PARTIAL, retry next run" if repo_failed else ""))
+
+    if args.dry_run:
+        print("DRY RUN, state not written. State would be:")
+        print(json.dumps(state, indent=2, sort_keys=True))
+    else:
+        tmp = args.state + ".tmp"
+        with open(tmp, "w") as f:
+            json.dump(state, f, indent=2, sort_keys=True)
+            f.write("\n")
+        os.replace(tmp, args.state)
+    print("\n".join(summary))
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

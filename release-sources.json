@@ -1,1 +1,23 @@
-WwogIHsKICAgICJyZXBvIjogInBhcml0eXRlY2gvcG9sa2Fkb3Qtc2RrIiwKICAgICJsYWJlbCI6ICJQb2xrYWRvdC1TREs6IHJlbGF5IERPVC9LU00vUGFzZW8sIEJ1bGxldGluLCBBc3NldEh1YiwgUGVvcGxlLCBCcmlkZ2VIdWIsIENvbGxlY3RpdmVzIiwKICAgICJhc3NldHMiOiBbIl5wb2xrYWRvdCQiLCAiXnBvbGthZG90LXBhcmFjaGFpbiQiLCAiXnBvbGthZG90LW9tbmktbm9kZSQiXSwKICAgICJub3RlIjogIlJlbGF5IGFuZCBzeXN0ZW0tcGFyYWNoYWluIG5vZGVzOiB1cGdyYWRlIG9uIHRoZSBjaGFpbiB0ZWFtJ3MgZ28sIG5vdCBvbiB0aGlzIHBpbmcgYWxvbmUuIgogIH0sCiAgewogICAgInJlcG8iOiAiZ2FsYWN0aWNjb3VuY2lsL2h5ZHJhdGlvbi1ub2RlIiwKICAgICJsYWJlbCI6ICJIeWRyYXRpb246IEhEWDEgKGh5ZHJhZHgsIGh5ZHJhZHgyKSIsCiAgICAiYXNzZXRzIjogWyJeaHlkcmFkeCQiXQogIH0sCiAgewogICAgInJlcG8iOiAiZ2FsYWN0aWNjb3VuY2lsL0Jhc2lsaXNrLW5vZGUiLAogICAgImxhYmVsIjogIkJhc2lsaXNrOiBCU1gxLCBCU1g0IiwKICAgICJhc3NldHMiOiBbIl5iYXNpbGlzayQiXQogIH0sCiAgewogICAgInJlcG8iOiAiQXN0YXJOZXR3b3JrL0FzdGFyIiwKICAgICJsYWJlbCI6ICJBc3RhcjogQVNUUjEgKHRhcmJhbGwgYXN0YXItY29sbGF0b3IpIiwKICAgICJhc3NldHMiOiBbIl5hc3Rhci1jb2xsYXRvci0uKi11YnVudHUteDg2XzY0XFwudGFyXFwuZ3okIl0KICB9Cl0K
+[
+  {
+    "repo": "paritytech/polkadot-sdk",
+    "label": "Polkadot-SDK: relay DOT/KSM/Paseo, Bulletin, AssetHub, People, BridgeHub, Collectives",
+    "assets": ["^polkadot$", "^polkadot-parachain$", "^polkadot-omni-node$"],
+    "note": "Relay and system-parachain nodes: upgrade on the chain team's go, not on this ping alone."
+  },
+  {
+    "repo": "galacticcouncil/hydration-node",
+    "label": "Hydration: HDX1 (hydradx, hydradx2)",
+    "assets": ["^hydradx$"]
+  },
+  {
+    "repo": "galacticcouncil/Basilisk-node",
+    "label": "Basilisk: BSX1, BSX4",
+    "assets": ["^basilisk$"]
+  },
+  {
+    "repo": "AstarNetwork/Astar",
+    "label": "Astar: ASTR1 (tarball astar-collator)",
+    "assets": ["^astar-collator-.*-ubuntu-x86_64\\.tar\\.gz$"]
+  }
+]

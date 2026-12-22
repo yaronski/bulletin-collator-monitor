@@ -1,1 +1,197 @@
-IyBDb2xsYXRvciBNb25pdG9yIChQb2xrYWRvdCArIEt1c2FtYSBlY29zeXN0ZW0pCgpUcmFja3Mgd2hldGhlciB5b3VyIGNvbGxhdG9ycy9ub2RlcyBhcmUgdmlzaWJsZSBvbiB0aGUgb2ZmaWNpYWwgW1BvbGthZG90IFRlbGVtZXRyeV0oaHR0cHM6Ly90ZWxlbWV0cnkucG9sa2Fkb3QuaW8vKSDigJQgd2l0aG91dCBuZWVkaW5nIGFjY2VzcyB0byB0aGUgbm9kZXMgdGhlbXNlbHZlcy4gV29ya3MgZm9yICoqYW55IGNoYWluIGluIHRoZSB0ZWxlbWV0cnkgcmVnaXN0cnkqKjogUG9sa2Fkb3QgQnVsbGV0aW4sIEt1c2FtYSBQZW9wbGUsIFBvbGthZG90IEFzc2V0IEh1YiwgdGhlIHJlbGF5cyB0aGVtc2VsdmVzLCBhbmQgMTUwKyBtb3JlLgoKVHdvIGRhdGEgc291cmNlcywgb25lIGRhc2hib2FyZDoKCjEuICoqVGVsZW1ldHJ5Kiog4oCUIGNvbm5lY3RzIHRvIGB3c3M6Ly9mZWVkLnRlbGVtZXRyeS5wb2xrYWRvdC5pby9mZWVkYCwgZGlzY292ZXJzIGFsbCBjaGFpbnMgZnJvbSB0aGUgbGl2ZSByZWdpc3RyeSBhbmQgc3Vic2NyaWJlcyB0byBldmVyeSBjaGFpbiB0aGF0IGhhcyBjb25maWd1cmVkIG5vZGVzIChvbmUgV1NTIGNvbm5lY3Rpb24gcGVyIGNoYWluLCBpbiBwYXJhbGxlbCkuIE1hdGNoZXMgYnkgKipsaWJwMnAgUGVlcklEKiogKHJlY29tbWVuZGVkIOKAlCBzdGFibGUgYWNyb3NzIHJlc3RhcnRzKSBvciAqKnRlbGVtZXRyeSBkaXNwbGF5IG5hbWUqKiAoZXhhY3QgY2FzZS1pbnNlbnNpdGl2ZSwgdW5hbWJpZ3VvdXMtc3Vic3RyaW5nIGZhbGxiYWNrKS4gQW5zd2VyczogKmlzIG15IG5vZGUgcnVubmluZyBhbmQgdmlzaWJsZT8qCjIuICoqT24tY2hhaW4qKiDigJQgcmVhZHMgYFNlc3Npb24uVmFsaWRhdG9yc2AsIGBDb2xsYXRvclNlbGVjdGlvbi5DYW5kaWRhdGVzYCBhbmQgYENvbGxhdG9yU2VsZWN0aW9uLkludnVsbmVyYWJsZXNgIHZpYSBgc3RhdGVfZ2V0U3RvcmFnZWAgb24gcHVibGljIFJQQyBlbmRwb2ludHMgKG5vIGBzdGF0ZV9jYWxsYCBuZWVkZWQpLiBNYXRjaGVzIHlvdXIgKipTUzU4IGFkZHJlc3MqKiBpbiBhbnkgZm9ybWF0IOKAlCBLdXNhbWEtIGFuZCBQb2xrYWRvdC1zdHlsZSBib3RoIGRlY29kZSB0byB0aGUgc2FtZSAzMi1ieXRlIGFjY291bnQsIHNvIGVpdGhlciBwcmVmaXggd29ya3Mgb24gYW55IGNoYWluLiBBbnN3ZXJzOiAqaXMgbXkgY29sbGF0b3IgaW4gdGhlIGFjdGl2ZSBzZXQgLyBzdGlsbCBhIGNhbmRpZGF0ZT8qCgpSdW5zIGFzIGEgR2l0SHViIEFjdGlvbnMgY3JvbiBldmVyeSAyIGhvdXJzLgoKKipQcml2YWN5Kio6IE5vZGUgUGVlcklEcyBhcmUgc3RvcmVkIGluIEdpdEh1YiBTZWNyZXRzLCBub3QgaW4gdGhlIHJlcG8uIFRoZSBwdWJsaWMgYHN0YXR1cy5qc29uYCBvbmx5IHNob3dzIHRydW5jYXRlZCBQZWVySURzIChgMTJEM0tvb1figKZNUm5yYCkuCgojIyBIb3cgaXQgd29ya3MKCmBgYApHaXRIdWIgQWN0aW9ucyAoZXZlcnkgMiBob3VycykKICDilJTilIAgc2NyaXB0cy9jaGVjay5tanMKICAgICAgIOKUnOKUgCByZWFkcyAgTk9ERVNfQ09ORklHIHNlY3JldCAgICAgICAgICAgKHlvdXIgbm9kZXMgLSBwcml2YXRlKQogICAgICAg4pSc4pSAIG9wZW5zICBXU1MgdG8gZmVlZC50ZWxlbWV0cnkucG9sa2Fkb3QuaW8vZmVlZAogICAgICAg4pSc4pSAIGhhcnZlc3RzIHRoZSBjaGFpbiByZWdpc3RyeSAoQWRkZWRDaGFpbiBtZXNzYWdlcyDigJQgbm8gaGFyZGNvZGVkIGdlbmVzaXMgaGFzaGVzKQogICAgICAg4pSc4pSAIHJlc29sdmVzIGVhY2ggY29uZmlndXJlZCBjaGFpbiBieSBsYWJlbCAoZXhhY3Qgb3IgdW5pcXVlIHN1YnN0cmluZykKICAgICAgIOKUnOKUgCBvcGVucyBvbmUgcGFyYWxsZWwgbGlzdGVuIHNlc3Npb24gcGVyIGNoYWluICg1IG1pbikKICAgICAgIOKUnOKUgCBtYXRjaGVzIG5vZGVzIGJ5IFBlZXJJRCBvciBkaXNwbGF5IG5hbWUKICAgICAgIOKUnOKUgCBkZXRlY3RzIG9mZmxpbmUgdHJhbnNpdGlvbnMgKGFsZXJ0cyBvbiBmaXJzdCBtaXNzZWQgY2hlY2sgYnkgZGVmYXVsdCkKICAgICAgIOKUnOKUgCBzZW5kcyAgVGVsZWdyYW0gYWxlcnQgb24gdHJhbnNpdGlvbgogICAgICAg4pSc4pSAIHNjYW5zIGZpbmFsaXplZCBibG9ja3Mgc2luY2UgbGFzdCBydW4gZm9yIGluY29taW5nIHRyYW5zZmVycyAobmF0aXZlICsgVVNEVCkg4oCUIGFsZXJ0cyBwZXIgZGVwb3NpdAogICAgICAg4pSU4pSAIHdyaXRlcyBzdGF0dXMuanNvbiAgICAgICAgICAgICAgKFBlZXJJRHMgdHJ1bmNhdGVkLCBjb21taXR0ZWQgdG8gcmVwbykKCkdpdEh1YiBQYWdlcwogIOKUlOKUgCBpbmRleC5odG1sIGZldGNoZXMgc3RhdHVzLmpzb24gZXZlcnkgNSBtaW4gYW5kIHJlbmRlcnMgdGhlIGRhc2hib2FyZApgYGAKCkEgbm9kZSBjb3VudHMgYXMgKipvZmZsaW5lKiogb25seSBpZiBpdCBkb2VzIG5vdCBhcHBlYXIgaW4gaXRzIGNoYWluJ3MgZmVlZCBhdCB0aGUgZW5kIG9mIHRoZSBsaXN0ZW4gd2luZG93LiBJZiBhIGNoYWluJ3MgZmVlZCAob3IgdGhlIHdob2xlIHRlbGVtZXRyeSBzZXJ2ZXIpIGlzIHVucmVhY2hhYmxlLCBhZmZlY3RlZCBub2RlcyBhcmUgbWFya2VkIGBlcnJvcmAgYW5kIG9mZmxpbmUgY291bnRpbmcgcGF1c2VzIOKAlCBhIGJyb2tlbiB0ZWxlbWV0cnkgc2VydmVyIG5ldmVyIGNhdXNlcyBmYWxzZSAib2ZmbGluZSIgYWxlcnRzLgoKfCBTdGF0dXMgfCBNZWFuaW5nIHwKfC0tLS0tLS0tfC0tLS0tLS0tLXwKfCBgb25saW5lYCB8IFByZXNlbnQgaW4gdGhlIHRlbGVtZXRyeSBmZWVkIHdpdGggZnJlc2ggYmxvY2tzIHwKfCBgc3RhbGVgIHwgUHJlc2VudCBidXQgZmxhZ2dlZCBzdGFsZSAobm8gZnJlc2ggdGVsZW1ldHJ5IGZvciB+MiBtaW4pIHwKfCBgb2ZmbGluZWAgfCBOb3QgaW4gdGhlIGZlZWQg4oCUIGFsZXJ0cyBvbiB0aGUgZmlyc3QgbWlzc2VkIGNoZWNrIHwKfCBgZXJyb3JgIHwgQ2hhaW4gZmVlZCB1bnJlYWNoYWJsZSAvIGNoYWluIHVua25vd24g4oCUIG9mZmxpbmUgY291bnRpbmcgcGF1c2VkIHwKCj4gKipUZWxlbWV0cnkgY2FycmllcyBubyBhZGRyZXNzZXMqKiAodGhlIEdSQU5EUEEgYXV0aG9yaXR5LXNldCBtZXNzYWdlcyBhcmUgbm90IGVtaXR0ZWQgYnkgdGhlIGN1cnJlbnQgYmFja2VuZCDigJQgdmVyaWZpZWQgYWdhaW5zdCBQb2xrYWRvdCwgS3VzYW1hIGFuZCB0aGUgc3lzdGVtIHBhcmFjaGFpbnMpLCBzbyBhZGRyZXNzIG1vbml0b3JpbmcgZ29lcyBvbi1jaGFpbiBpbnN0ZWFkOiB0aGUgY2hlY2tlciByZWFkcyB0aGUgYWN0aXZlL2NhbmRpZGF0ZSBzZXRzIGRpcmVjdGx5IGZyb20gdGhlIGNoYWluJ3Mgc3RvcmFnZSBvdmVyIHB1YmxpYyBSUEMuIFBlZXJJRCByZW1haW5zIHRoZSByaWdodCBpZGVudGl0eSBmb3IgdGVsZW1ldHJ5OyBkaXNwbGF5IG5hbWVzIGFyZSBvcGVyYXRvci1jaG9zZW4gYW5kIG5vdCBlbmZvcmNlZCB1bmlxdWUuCgoqKk9uLWNoYWluIHNlbWFudGljcyoqIChwZXIgd2F0Y2hlZCBhZGRyZXNzKToKCnwgYGNoYWluU3RhdHVzYCB8IE1lYW5pbmcgfCBBbGVydCB8CnwtLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tfC0tLS0tLS18CnwgYGFjdGl2ZWAgfCBJbiBgU2Vzc2lvbi5WYWxpZGF0b3JzYCDigJQgY3VycmVudGx5IGF1dGhvcmluZyBibG9ja3MgfCDigJQgfAp8IGBzdGFuZGJ5YCB8IENhbmRpZGF0ZS9pbnZ1bG5lcmFibGUsIG5vdCBpbiB0aGlzIHNlc3Npb24ncyBhY3RpdmUgc2V0IChub3JtYWwgcm90YXRpb24pIHwg4oCUIHwKfCBgbWlzc2luZ2AgfCBOb3QgaW4gdmFsaWRhdG9ycywgY2FuZGlkYXRlcyBvciBpbnZ1bG5lcmFibGVzIOKAlCBraWNrZWQvdW5ib25kZWQgfCBhZnRlciBOIGNvbnNlY3V0aXZlIGNoZWNrcyB8CnwgKFJQQyBlcnJvcikgfCBFbmRwb2ludCB1bnJlYWNoYWJsZSB8IG5vIGFsZXJ0IChvZmZsaW5lIGNvdW50aW5nIHBhdXNlZCkgfAoKUmVsYXkgY2hhaW5zIChQb2xrYWRvdC9LdXNhbWEpOiB0aGUgc2V0IGlzIGVyYS1iYXNlZCBhbmQgaHVnZSAoNjAwLzcwMCksIHNvIGFkZHJlc3NlcyB0aGVyZSBhcmUgZGlzcGxheS1vbmx5IOKAlCBgYWN0aXZlYC9gc3RhbmRieWAsIG5vIG1pc3NpbmctYWxlcnRzLiBTeXN0ZW0gcGFyYWNoYWluczogYG1pc3NpbmdgIG1lYW5zIHlvdXIgYm9uZCBsZWZ0IHRoZSBjYW5kaWRhdGUgbGlzdCDigJQgdGhhdCBhbGVydHMuCgoqKkluY29taW5nIHRyYW5zZmVycyAoZGVwb3NpdHMpKiog4oCUIGV2ZXJ5IHJ1biBhbHNvIHNjYW5zIHRoZSBmaW5hbGl6ZWQgYmxvY2tzIHNpbmNlIHRoZSBwcmV2aW91cyBydW4gKGBjaGFpbnMuPGxhYmVsPi5sYXN0U2Nhbm5lZEJsb2NrYCBpbiBzdGF0dXMuanNvbjsgZmlyc3QgcnVuOiBsYXN0IDUwIGJsb2NrcykgZm9yIHRyYW5zZmVycyAqdG8qIGVhY2ggd2F0Y2hlZCBhZGRyZXNzOiBgYmFsYW5jZXMuVHJhbnNmZXJgIChuYXRpdmUgS1NNL0RPVCkgYW5kLCBvbiBBc3NldCBIdWIsIGBhc3NldHMuVHJhbnNmZXJyZWRgL2Bhc3NldHMuSXNzdWVkYCBmb3IgVVNEVCAoYXNzZXQgMTk4NCDigJQgb3ZlcnJpZGUgcGVyIGNoYWluIHdpdGggYCJkZXBvc2l0QXNzZXRzIjogeyAiUG9sa2Fkb3QgQXNzZXQgSHViIjogWzE5ODRdIH1gIGluIGNvbmZpZy5qc29uKS4gQWxsIGhpdHMgb2Ygb25lIG5vZGUgaW4gb25lIHJ1biBiZWNvbWUgYSBzaW5nbGUgVGVsZWdyYW0gbWVzc2FnZToKCmBgYApEZXBvc2l0IHJlY2VpdmVkCgpFeHRyYUNvaW4gKFBvbGthZG90IEFzc2V0IEh1YikKMTJFWFRycmZvOUxUYks3VG9CNVhla1hKeXNqb1dDZzNTeXFnQU1hRnBYeVhIUVVGClVTRFQgMSw1MDAgZnJvbSAxNFFLRnJCbW5oUDV4b0gxdDduQzJxN21zc2dqNjcxQWh6VGhzR2V3VmozRWE4WHQgKGJsb2NrIDIzODUyMjE0KQpET1QgMC4xIGZyb20gMWNHOXptTVFaTEhnRHFuYkJHMTNQdDJEZjZQSG1CTnFHOEVZVVhRbjlFZFdhOWogKGJsb2NrIDIzODUyNTQ1KQpgYGAKClJld2FyZCBwYXlvdXRzIGFyZSBub3QgYFRyYW5zZmVyYCBldmVudHMgYW5kIHN0YXkgc2lsZW50LiBUaGUgc2NhbiByZWFkcyByYXcgYFN5c3RlbS5FdmVudHNgIGJ5dGVzIGFuZCBtYXRjaGVzIHRoZSBwYWxsZXQvdmFyaWFudCBpbmRleCBieXRlcyAodmVyaWZpZWQgYWdhaW5zdCBjaGFpbiBtZXRhZGF0YSBzcGVjIDIwMDYwMDA6IEJhbGFuY2VzID0gMTAsIEFzc2V0cyA9IDUwKTsgYWZ0ZXIgYSBydW50aW1lIHVwZ3JhZGUgdGhhdCByZW9yZGVycyBwYWxsZXRzIGl0IGtlZXBzIHJ1bm5pbmcgYnV0IG1hdGNoZXMgbm90aGluZyDigJQgYGRlcG9zaXRTY2FuLm5hdGl2ZVBhdHRlcm5zYCBpbiBzdGF0dXMuanNvbiBob2xkcyB0aGUgcmF3IHBhdHRlcm4gY291bnQgcGVyIHdpbmRvdyAoMCBhY3Jvc3MgaHVuZHJlZHMgb2YgYmxvY2tzIG9uIGEgYnVzeSBjaGFpbiA9IGluZGV4IGNoYW5nZWQpLiBLbm9iczogYERFUE9TSVRfU0NBTl9GSVJTVGAgKDUwKSwgYERFUE9TSVRfU0NBTl9NQVhgICgyMDAwKSwgYERFUE9TSVRfU0NBTl9CVURHRVRfTVNgICgxNTAwMDApLCBgVEVMRUdSQU1fRFJZX1JVTj0xYCAocHJpbnQgYWxlcnRzIGluc3RlYWQgb2Ygc2VuZGluZykuIERldGVjdGlvbiBsYXRlbmN5ID0gY3JvbiBpbnRlcnZhbCAoMiBoIGF0IGA3ICovMiAqICogKmApLgoKIyMgRGFzaGJvYXJkCgotICoqV2F0Y2hlZCBjb2xsYXRvcnMqKiDigJQgb25lIGNhcmQgcGVyIGNvbmZpZ3VyZWQgbm9kZS4gVGhlIGNvbG9yZWQgbGVmdCBlZGdlIHNob3dzIHRoZSByZWxheSAocHVycGxlID0gUG9sa2Fkb3QsIG9yYW5nZSA9IEt1c2FtYSwgZ3JleSA9IG90aGVyKSBhbmQgYSB2ZXJ0aWNhbCBsYWJlbCB3aXRoIHRoZSBjaGFpbiBuYW1lLCByZWxheSBwcmVmaXggc3RyaXBwZWQ6IGEgUG9sa2Fkb3QgQnVsbGV0aW4gY2FyZCBzYXlzICoqYnVsbGV0aW4qKiwgS3VzYW1hIFBlb3BsZSBzYXlzICoqcGVvcGxlKiosIGEgcmVsYXkgaXRzZWxmIHNheXMgKipwb2xrYWRvdCoqLyoqa3VzYW1hKiouIEVhY2ggY2FyZCBzaG93cyBiZXN0L2ZpbmFsaXplZCBibG9jaywgcGVlcnMsIFR0UEIsIGF2ZXJhZ2UgdXBsb2FkL2Rvd25sb2FkLCBzdGF0ZSBjYWNoZSBzaXplLCBjbGllbnQgdmVyc2lvbiwgdXB0aW1lLCBjb25zZWN1dGl2ZS1vZmZsaW5lIGNvdW50IGFuZCBhIGJlc3QtYmxvY2sgaGlzdG9yeSBzcGFya2xpbmUuCi0gKipBbGwgbm9kZXMgb24gdGVsZW1ldHJ5Kiog4oCUIHBlciBjaGFpbjogZXZlcnkgbm9kZSBjdXJyZW50bHkgdmlzaWJsZSBvbiB0ZWxlbWV0cnksIHdpdGggYmxvY2sgbGFnIHZzLiBjaGFpbiBiZXN0LCBvbmUgIlNob3cgYWxsIE4gbm9kZXMiIHRvZ2dsZSBwZXIgY2hhaW4uIEhvdmVyIGEgdHJ1bmNhdGVkIFBlZXJJRCB0byBzZWUgdGhlIGZ1bGwgb25lIOKAlCB0aGUgZWFzaWVzdCB3YXkgdG8gZmluZCBQZWVySURzIG9mIG5vZGVzIHlvdSB3YW50IHRvIHdhdGNoLgotIENhcmRzIHNvcnQgb2ZmbGluZS9zdGFsZS9lcnJvciBmaXJzdCwgdGhlbiBieSBjaGFpbi4gVGhlIGJhbm5lciBhdCB0aGUgdG9wIGxpc3RzIG9mZmxpbmUgbm9kZXM7IGlmIHRoZSB0ZWxlbWV0cnkgZmVlZCBpdHNlbGYgaXMgZG93biwgaXQgc2F5cyBzbyBhbmQgb2ZmbGluZSBkZXRlY3Rpb24gcGF1c2VzLgoKIyMgQWRkaW5nIG5vZGVzCgpBZGQgZW50cmllcyB0byB0aGUgYE5PREVTX0NPTkZJR2Agc2VjcmV0IChvciBgY29uZmlnLmpzb25gKS4gQW55IGNoYWluIHZpc2libGUgb24gW3RlbGVtZXRyeS5wb2xrYWRvdC5pb10oaHR0cHM6Ly90ZWxlbWV0cnkucG9sa2Fkb3QuaW8vKSB3b3JrcyDigJQgdGhlIGNoYWluIHJlZ2lzdHJ5IGlzIGRpc2NvdmVyZWQgbGl2ZSBldmVyeSBydW4sIHNvIG5ldyBjaGFpbnMgYXJlIHBpY2tlZCB1cCBhdXRvbWF0aWNhbGx5LiBQb2xrYWRvdC0gYW5kIEt1c2FtYS1zaWRlIGNoYWlucyBhcmUgZXF1YWxseSBzdXBwb3J0ZWQuCgoqKldoZXJlIHRvIGdldCB0aGUgUGVlcklEOioqCgp8IFNvdXJjZSB8IEhvdyB8CnwtLS0tLS0tLXwtLS0tLXwKfCBPbiB0aGUgbm9kZSBpdHNlbGYgfCBgam91cm5hbGN0bCAtdSA8c2VydmljZT4gLWIgXHwgZ3JlcCAiTG9jYWwgbm9kZSBpZGVudGl0eSJgIChvciBkb2NrZXIgbG9ncykgfAp8IFRlbGVtZXRyeSBkYXNoYm9hcmQgfCBDaGFpbiBzZWN0aW9uIOKGkiAiU2hvdyBhbGwgbm9kZXMiIOKGkiBob3ZlciB0aGUgdHJ1bmNhdGVkIFBlZXJJRCBmb3IgdGhlIGZ1bGwgb25lIHwKfCBzdGF0dXMuanNvbiB8IGBjaGFpbnMuPGxhYmVsPi5ub2Rlc1RhYmxlW10ucGVlcklkYCAoZnVsbCB2YWx1ZTsgb25seSB0aGUgd2F0Y2hlZC1ub2RlIHNlY3Rpb24gdHJ1bmNhdGVzKSB8CgoqKkNoYWluIGxhYmVsIHJlc29sdXRpb24qKjogYGNoYWluYCBpcyBtYXRjaGVkIGFnYWluc3QgdGhlIGxpdmUgdGVsZW1ldHJ5IHJlZ2lzdHJ5IOKAlCBleGFjdCBsYWJlbCBmaXJzdCAoZS5nLiBgIlBvbGthZG90IEJ1bGxldGluImApLCB0aGVuIHVuaXF1ZSBzdWJzdHJpbmcgKGAicGVvcGxlIGt1c2FtYSJgLCBgImFzc2V0IGh1YiJgKS4gQSByYXcgZ2VuZXNpcyBoYXNoIChgMHjigKZgLCA2NCBoZXggY2hhcnMpIGFsc28gd29ya3MuIEFtYmlndW91cyBzdWJzdHJpbmdzIChlLmcuIGp1c3QgYCJwZW9wbGUiYCB3aGVuIHNldmVyYWwgUGVvcGxlIGNoYWlucyBleGlzdCkgZmFpbCBsb3VkbHkgd2l0aCBgZXJyb3JgIGluc3RlYWQgb2Ygc2lsZW50bHkgbWF0Y2hpbmcgdGhlIHdyb25nIGNoYWluLgoKKipOYW1lIG1hdGNoaW5nKiogKGBuYW1lYCBpbnN0ZWFkIG9mIGBwZWVySWRgKTogZXhhY3QgY2FzZS1pbnNlbnNpdGl2ZSBkaXNwbGF5LW5hbWUgbWF0Y2gsIGZhbGxpbmcgYmFjayB0byBzdWJzdHJpbmcgaWYgZXhhY3RseSBvbmUgbm9kZSBtYXRjaGVzLiBBbWJpZ3VpdHkg4oaSIGBlcnJvcmAuIE5hbWVzIGFyZSBvcGVyYXRvci1jaG9zZW47IFBlZXJJRCBpcyBzYWZlci4KCiMjIFF1aWNrIHN0YXJ0CgojIyMgMS4gRm9yayB0aGlzIHJlcG8KCiMjIyAyLiBBZGQgR2l0SHViIFNlY3JldHMKCkdvIHRvICoqU2V0dGluZ3Mg4oaSIFNlY3JldHMgYW5kIHZhcmlhYmxlcyDihpIgQWN0aW9ucyoqIGFuZCBhZGQgdGhlc2UgcmVwb3NpdG9yeSBzZWNyZXRzOgoKfCBTZWNyZXQgfCBSZXF1aXJlZCB8IEV4YW1wbGUgdmFsdWUgfAp8LS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS18CnwgYE5PREVTX0NPTkZJR2AgfCAqKlllcyoqIHwgU2VlIGJlbG93IHwKfCBgVEVMRUdSQU1fQk9UX1RPS0VOYCB8IE9wdGlvbmFsIHwgYDEyMzQ1NjpBQkMtREVGMTIzNGdoSWtsLXp5eDU3VzJ2MXUxMjNldzExYCB8CnwgYFRFTEVHUkFNX0NIQVRfSURgIHwgT3B0aW9uYWwgKGJ1dCByZXF1aXJlZCBpZiB0b2tlbiBpcyBzZXQpIHwgYDEyMzQ1Njc4OWAgb3IgYDEyMzQ1Njc4OSw5ODc2NTQzMjFgIHwKCiMjIyMgYE5PREVTX0NPTkZJR2AgZm9ybWF0CgpgYGBqc29uCnsKICAibm9kZXMiOiBbCiAgICB7CiAgICAgICJjaGFpbiI6ICJQb2xrYWRvdCBCdWxsZXRpbiIsCiAgICAgICJwZWVySWQiOiAiMTJEM0tvb1dNYzdaSjZKR2llaEcxSDQ1Skw2OVFUUGl2RUJuem04TGloa0VFRmpZTVJuciIsCiAgICAgICJsYWJlbCI6ICJFeHRyYUNvaW4iCiAgICB9LAogICAgewogICAgICAiY2hhaW4iOiAiS3VzYW1hIFBlb3BsZSIsCiAgICAgICJuYW1lIjogIkV4dHJhQ29pbiIsCiAgICAgICJsYWJlbCI6ICJFeHRyYUNvaW4gKFBlb3BsZSkiCiAgICB9LAogICAgewogICAgICAiY2hhaW4iOiAiUG9sa2Fkb3QgQXNzZXQgSHViIiwKICAgICAgImFkZHJlc3MiOiAiMTVvRjR1Vkp3bW80VGRHVzdWZlF4TkxhdmpDWHZpcXhUOVMxTWdiak1OSHI2U3A1IiwKICAgICAgImxhYmVsIjogIk15IEFIIGNvbGxhdG9yIChieSBhZGRyZXNzKSIKICAgIH0KICBdLAogICJjb25zZWN1dGl2ZU9mZmxpbmVDaGVja3NCZWZvcmVBbGVydCI6IDIKfQpgYGAKCi0gYGNoYWluYCDigJQgdGVsZW1ldHJ5IGNoYWluIGxhYmVsIChleGFjdCwgdW5pcXVlIHN1YnN0cmluZywgb3IgZ2VuZXNpcyBoYXNoKQotIGBwZWVySWRgIOKAlCByZWNvbW1lbmRlZCBmb3IgdGVsZW1ldHJ5LCBzdGFibGUgYWNyb3NzIG5vZGUgcmVzdGFydHMKLSBgbmFtZWAg4oCUIGFsdGVybmF0aXZlIHRlbGVtZXRyeSBtYXRjaGVyOiBleGFjdCBjYXNlLWluc2Vuc2l0aXZlIGRpc3BsYXkgbmFtZTsgZmFsbHMgYmFjayB0byBzdWJzdHJpbmcgaWYgZXhhY3RseSBvbmUgbm9kZSBtYXRjaGVzCi0gYGFkZHJlc3NgIOKAlCBTUzU4IGFkZHJlc3MgKGFueSBwcmVmaXgg4oCUIEt1c2FtYSBgQ+KApmAvYEbigKZgL2BH4oCmYC9gSOKApmAgYW5kIFBvbGthZG90IGAx4oCmYC9gNeKApmAgc3R5bGVzIGJvdGggd29yazsgZGVjb2RlZCBhbmQgbWF0Y2hlZCBieSB0aGUgcmF3IGFjY291bnQpLiBDYW4gYmUgY29tYmluZWQgd2l0aCBgcGVlcklkYC9gbmFtZWAgaW4gb25lIGVudHJ5IGZvciBmdWxsIHZpc2liaWxpdHksIG9yIHVzZWQgYWxvbmUKLSBgbGFiZWxgIOKAlCB3aGF0IHRoZSBkYXNoYm9hcmQgY2FyZCBzaG93cwotIGBjb25zZWN1dGl2ZU9mZmxpbmVDaGVja3NCZWZvcmVBbGVydGAg4oCUIGRlZmF1bHQgMTogYWxlcnQgZmlyZXMgb24gdGhlIGZpcnN0IG1pc3NlZCBjaGVjaywgc28gbWF4IGxhdGVuY3kgPSBvbmUgc2NoZWR1bGUgaW50ZXJ2YWwgKDIgaCkuIFJhaXNlIGl0IHRvIGRhbXAgc2luZ2xlLXJ1biBoaWNjdXBzIChlLmcuIHRlbGVtZXRyeSByZXN0YXJ0cykuCgojIyMjIEdldHRpbmcgVGVsZWdyYW0gY3JlZGVudGlhbHMKCjEuICoqQ3JlYXRlIGJvdCoqOiBNZXNzYWdlIFtAQm90RmF0aGVyXShodHRwczovL3QubWUvYm90ZmF0aGVyKSDihpIgYC9uZXdib3RgIOKGkiBmb2xsb3cgcHJvbXB0cyDihpIgY29weSB0aGUgdG9rZW4KMi4gKipTZXQgYm90IHByb2ZpbGUgcGljKiogKG9wdGlvbmFsKTogYC9zZXR1c2VycGljYCDihpIgdXBsb2FkIGB0ZWxlZ3JhbUJvdFByb2ZpbGVQaWMucG5nYCBmcm9tIHRoaXMgcmVwbwozLiAqKkdldCB5b3VyIGNoYXQgSUQqKjogc2VuZCBhbnkgbWVzc2FnZSB0byB5b3VyIGJvdCwgdGhlbiBvcGVuIGBodHRwczovL2FwaS50ZWxlZ3JhbS5vcmcvYm90WU9VUl9UT0tFTi9nZXRVcGRhdGVzYCBhbmQgbG9vayBmb3IgYCJjaGF0Ijp7ImlkIjoxMjM0NTY3ODlgCgojIyMgMy4gRW5hYmxlIEdpdEh1YiBQYWdlcwoKKipTZXR0aW5ncyDihpIgUGFnZXMqKiDihpIgU291cmNlOiAqKkRlcGxveSBmcm9tIGEgYnJhbmNoKiog4oaSIEJyYW5jaDogYG1haW5gLCBmb2xkZXI6IGAvIChyb290KWAKCkRhc2hib2FyZDogYGh0dHBzOi8vWU9VUl9VU0VSTkFNRS5naXRodWIuaW8vYnVsbGV0aW4tY29sbGF0b3ItbW9uaXRvci9gCgojIyMgNC4gVHJpZ2dlciBmaXJzdCBydW4KCioqQWN0aW9ucyDihpIgQ29sbGF0b3IgbW9uaXRvciDihpIgUnVuIHdvcmtmbG93KioKCiMjIEdpdEh1YiBBY3Rpb25zIHVzYWdlCgpUaGUgc2NoZWR1bGVkIHdvcmtmbG93IHJ1bnMgKipldmVyeSAyIGhvdXJzKiogKDEyIHJ1bnMvZGF5LCB+NiBtaW4gZWFjaCDiiYggNzIgbWluIG9mIEFjdGlvbnMgdGltZSBwZXIgZGF5IOKAlCBmYXIgYmVsb3cgYW55IGZyZWUtdGllciBsaW1pdCkuIE9uZSBydW4gY292ZXJzICoqYWxsKiogY29uZmlndXJlZCBjaGFpbnMgYW5kIG5vZGVzOiB0aGUgY2hlY2tlciBvcGVucyBvbmUgdGVsZW1ldHJ5IHNlc3Npb24gcGVyIGNoYWluIGluIHBhcmFsbGVsLCBzbyBhZGRpbmcgbW9yZSBub2Rlcy9jaGFpbnMgZG9lcyBub3QgYWRkIHJ1bnMgb3IgbWludXRlcy4KCi0gVG8gY2hhbmdlIHRoZSBjYWRlbmNlOiBlZGl0IGAuZ2l0aHViL3dvcmtmbG93cy9tb25pdG9yLnltbGAgKGBzY2hlZHVsZSDihpIgY3JvbmAsIGN1cnJlbnRseSBgNyAqLzIgKiAqICpgIOKAlCBtaW51dGUgNyBhdm9pZHMgdGhlIHRvcC1vZi1ob3VyIHJ1c2ggb24gc2hhcmVkIHJ1bm5lcnMpLgotIGBzdGF0dXMuanNvbmAgY29tbWl0cyB1c2UgYFtza2lwIGNpXWAsIHNvIHRoZXkgbmV2ZXIgdHJpZ2dlciBhZGRpdGlvbmFsIHJ1bnMuCi0gQWxlcnQgbGF0ZW5jeSA9IHNjaGVkdWxlIMOXIGBjb25zZWN1dGl2ZU9mZmxpbmVDaGVja3NCZWZvcmVBbGVydGAgKGRlZmF1bHQgMSDDlyAyIGggPSAyIGgpLgoKIyMgU3RhYmxlIHJlbGVhc2Ugbm90aWZpZXIKCkdpdEh1YidzIG93biAiUmVsZWFzZXMiIHdhdGNoIGNhbm5vdCBleGNsdWRlIHByZS1yZWxlYXNlcywgYW5kIHNldmVyYWwgY2hhaW4gcmVwb3MgcHVibGlzaCBydW50aW1lLW9ubHkgb3IgY3JhdGVzLW9ubHkgcmVsZWFzZXMgYXMgb3JkaW5hcnkgcmVsZWFzZXMuIEEgc2Vjb25kIHdvcmtmbG93IChgLmdpdGh1Yi93b3JrZmxvd3MvcmVsZWFzZS1ub3RpZmllci55bWxgLCBldmVyeSAxNSBtaW51dGVzKSB0aGVyZWZvcmUgcG9sbHMgdGhlIEdpdEh1YiBBUEkgaXRzZWxmOgoKLSBgcmVsZWFzZS1zb3VyY2VzLmpzb25gIGxpc3RzIHRoZSByZXBvcyB0byB3YXRjaCBhbmQsIHBlciByZXBvLCB0aGUgYXNzZXQgbmFtZShzKSB0aGF0IG1ha2UgYSByZWxlYXNlIGEgKm5vZGUgYmluYXJ5IHJlbGVhc2UqIChyZWdleCBwZXIgYXNzZXQpLgotIEEgcmVsZWFzZSBhbGVydHMgb25seSBpZiBpdCBpcyBgcHJlcmVsZWFzZT1mYWxzZWAsIGBkcmFmdD1mYWxzZWAsIGNhcnJpZXMgYSBtYXRjaGluZyBhc3NldCBhbmQgaXMgbmV3ZXIgdGhhbiB0aGUgcGVyLXJlcG8gd2F0ZXJtYXJrIGluIGByZWxlYXNlLW5vdGlmaWVyLXN0YXRlLmpzb25gLiBQcmUtcmVsZWFzZXMsIHJ1bnRpbWUtb25seSBXQVNNIHJlbGVhc2VzIGFuZCBjcmF0ZXMtb25seSBwYXRjaGVzIHN0YXkgc2lsZW50LgotIFJlbGVhc2VzIHlvdW5nZXIgdGhhbiAxMCBtaW51dGVzIGFyZSBpZ25vcmVkIChhc3NldHMgbWF5IHN0aWxsIGJlIHVwbG9hZGluZyk7IGFzc2V0LWxlc3Mgc3RhYmxlIHJlbGVhc2VzIGhvbGQgdGhlIHdhdGVybWFyayBmb3IgNiBob3VycyBiZWZvcmUgYmVpbmcgc2tpcHBlZC4KLSBUZWxlZ3JhbSBmYWlsdXJlIG9yIEdpdEh1YiBBUEkgZXJyb3I6IHRoZSBydW4gZmFpbHMsIHlvdSBnZXQgYSBmYWlsdXJlIHBpbmcgd2l0aCB0aGUgcnVuIFVSTCwgbm90aGluZyBpcyBtYXJrZWQgYXMgc2VudCBhbmQgdGhlIG5leHQgcnVuIHJldHJpZXMuCi0gVGhlIGZpcnN0IHJ1biBzZWVkcyB0aGUgd2F0ZXJtYXJrcyBzaWxlbnRseS4gKipBY3Rpb25zIOKGkiBSZWxlYXNlIG5vdGlmaWVyIOKGkiBSdW4gd29ya2Zsb3cqKiB3aXRoIGB0ZXN0X21lc3NhZ2VgIGNoZWNrZWQgc2VuZHMgYSBUZWxlZ3JhbSB0ZXN0IG1lc3NhZ2UgYW5kIHRoZW4gcnVucyB0aGUgbm9ybWFsIGNoZWNrLgoKVG8gYXZvaWQgZG91YmxlIG5vdGlmaWNhdGlvbnMsIHNldCB0aGUgR2l0SHViIHdhdGNoIG9mIHRoZSBsaXN0ZWQgcmVwb3MgdG8gKipQYXJ0aWNpcGF0ZSBhbmQgQG1lbnRpb25zKiogKHJlcG8g4oaSICoqV2F0Y2gqKiDihpIgKipQYXJ0aWNpcGF0ZSBhbmQgQG1lbnRpb25zKiopLiBDb3N0OiA5NiBzaG9ydCBydW5zIHBlciBkYXksIHJvdWdobHkgMzAgbWludXRlcyBvZiBBY3Rpb25zIHRpbWUuCgojIyBGaWxlcwoKfCBGaWxlIHwgUHVycG9zZSB8CnwtLS0tLS18LS0tLS0tLS0tfAp8IGBjb25maWcuanNvbmAgfCBUZW1wbGF0ZSBvbmx5LiBSZWFsIGNvbmZpZyBjb21lcyBmcm9tIGBOT0RFU19DT05GSUdgIHNlY3JldC4gfAp8IGBzdGF0dXMuanNvbmAgfCBBdXRvLXVwZGF0ZWQgYnkgQ0kuIFBlZXJJRHMgYXJlIHRydW5jYXRlZCBmb3IgcHJpdmFjeS4gfAp8IGBpbmRleC5odG1sYCB8IERhc2hib2FyZC4gRmV0Y2hlcyBgc3RhdHVzLmpzb25gIGV2ZXJ5IDUgbWluLiB8CnwgYHNjcmlwdHMvY2hlY2subWpzYCB8IE5vZGUuanMgY2hlY2tlci4gUnVucyBpbiBHaXRIdWIgQWN0aW9ucy4gTm8gZGVwZW5kZW5jaWVzLiB8CnwgYHJwY1VybHNgIChjb25maWcpIHwgUGVyLWNoYWluIFJQQyBlbmRwb2ludHMuIERlZmF1bHRzOiBQb2xrYWRvdCwgS3VzYW1hLCBib3RoIEFzc2V0IEh1YnMsIGJvdGggUGVvcGxlLCBib3RoIENvcmV0aW1lIGNoYWlucy4gQnVsbGV0aW4gaGFzIG5vIHB1YmxpYyBSUEMg4oCUIHRlbGVtZXRyeS1vbmx5IHRoZXJlLiB8CnwgYC5naXRodWIvd29ya2Zsb3dzL21vbml0b3IueW1sYCB8IENyb24gc2NoZWR1bGUgKyBnaXQtcHVzaCBsb2dpYy4gfAp8IGBzY3JpcHRzL3JlbGVhc2Vfbm90aWZpZXIucHlgIHwgU3RhYmxlLXJlbGVhc2UgcG9sbGVyOiBhc3NldC1hd2FyZSBwZXItcmVwbyBjaGVjaywgVGVsZWdyYW0gYWxlcnQsIHdhdGVybWFyayBzdGF0ZS4gfAp8IGByZWxlYXNlLXNvdXJjZXMuanNvbmAgfCBSZXBvcyBhbmQgYXNzZXQgcGF0dGVybnMgd2F0Y2hlZCBieSB0aGUgcmVsZWFzZSBub3RpZmllci4gfAp8IGByZWxlYXNlLW5vdGlmaWVyLXN0YXRlLmpzb25gIHwgQXV0by11cGRhdGVkIGJ5IENJLiBQZXItcmVwbyB3YXRlcm1hcmsgb2YgdGhlIGxhc3QgcHJvY2Vzc2VkIHJlbGVhc2UuIHwKfCBgLmdpdGh1Yi93b3JrZmxvd3MvcmVsZWFzZS1ub3RpZmllci55bWxgIHwgUmVsZWFzZSBub3RpZmllciBjcm9uIChldmVyeSAxNSBtaW4pICsgZ2l0LXB1c2ggbG9naWMuIHwKCiMjIExvY2FsIGRldmVsb3BtZW50CgpgYGBiYXNoCm5vZGUgc2NyaXB0cy9jaGVjay5tanMgICAgICAgICMgZnVsbCBydW46IHJlZ2lzdHJ5IGRpc2NvdmVyeSArIDUgbWluIGxpc3RlbiB3aW5kb3dzCkRJU0NPVkVSX01TPTgwMDAgTElTVEVOX01TPTIwMDAwIG5vZGUgc2NyaXB0cy9jaGVjay5tanMgICAjIHNob3J0IHRlc3QgcnVuCk5PREVTX0NPTkZJRz0iJChjYXQgbXktbm9kZXMuanNvbikiIG5vZGUgc2NyaXB0cy9jaGVjay5tanMgIyB0ZXN0IHdpdGggeW91ciBvd24gY29uZmlnCm5weCBzZXJ2ZSAuIC1wIDMwMDAgICAgICAgICAgICMgc2VydmUgdGhlIGRhc2hib2FyZCBsb2NhbGx5CmBgYAoKTm8gYG5wbSBpbnN0YWxsYCBuZWVkZWQg4oCUIHRoZSBjaGVja2VyIHVzZXMgb25seSBOb2RlLmpzIGJ1aWx0LWlucyAoTm9kZSAyMisgaGFzIG5hdGl2ZSBgV2ViU29ja2V0YDsgdGhlIHdvcmtmbG93IHBpbnMgTm9kZSAyMikuCg==
+# Collator Monitor (Polkadot + Kusama ecosystem)
+
+Tracks whether your collators/nodes are visible on the official [Polkadot Telemetry](https://telemetry.polkadot.io/) — without needing access to the nodes themselves. Works for **any chain in the telemetry registry**: Polkadot Bulletin, Kusama People, Polkadot Asset Hub, the relays themselves, and 150+ more.
+
+Two data sources, one dashboard:
+
+1. **Telemetry** — connects to `wss://feed.telemetry.polkadot.io/feed`, discovers all chains from the live registry and subscribes to every chain that has configured nodes (one WSS connection per chain, in parallel). Matches by **libp2p PeerID** (recommended — stable across restarts) or **telemetry display name** (exact case-insensitive, unambiguous-substring fallback). Answers: *is my node running and visible?*
+2. **On-chain** — reads `Session.Validators`, `CollatorSelection.Candidates` and `CollatorSelection.Invulnerables` via `state_getStorage` on public RPC endpoints (no `state_call` needed). Matches your **SS58 address** in any format — Kusama- and Polkadot-style both decode to the same 32-byte account, so either prefix works on any chain. Answers: *is my collator in the active set / still a candidate?*
+
+Runs as a GitHub Actions cron every 2 hours.
+
+**Privacy**: Node PeerIDs are stored in GitHub Secrets, not in the repo. The public `status.json` only shows truncated PeerIDs (`12D3KooW…MRnr`).
+
+## How it works
+
+```
+GitHub Actions (every 2 hours)
+  └─ scripts/check.mjs
+       ├─ reads  NODES_CONFIG secret           (your nodes - private)
+       ├─ opens  WSS to feed.telemetry.polkadot.io/feed
+       ├─ harvests the chain registry (AddedChain messages — no hardcoded genesis hashes)
+       ├─ resolves each configured chain by label (exact or unique substring)
+       ├─ opens one parallel listen session per chain (5 min)
+       ├─ matches nodes by PeerID or display name
+       ├─ detects offline transitions (alerts on first missed check by default)
+       ├─ sends  Telegram alert on transition
+       ├─ scans finalized blocks since last run for incoming transfers (native + USDT) — alerts per deposit
+       └─ writes status.json              (PeerIDs truncated, committed to repo)
+
+GitHub Pages
+  └─ index.html fetches status.json every 5 min and renders the dashboard
+```
+
+A node counts as **offline** only if it does not appear in its chain's feed at the end of the listen window. If a chain's feed (or the whole telemetry server) is unreachable, affected nodes are marked `error` and offline counting pauses — a broken telemetry server never causes false "offline" alerts.
+
+| Status | Meaning |
+|--------|---------|
+| `online` | Present in the telemetry feed with fresh blocks |
+| `stale` | Present but flagged stale (no fresh telemetry for ~2 min) |
+| `offline` | Not in the feed — alerts on the first missed check |
+| `error` | Chain feed unreachable / chain unknown — offline counting paused |
+
+> **Telemetry carries no addresses** (the GRANDPA authority-set messages are not emitted by the current backend — verified against Polkadot, Kusama and the system parachains), so address monitoring goes on-chain instead: the checker reads the active/candidate sets directly from the chain's storage over public RPC. PeerID remains the right identity for telemetry; display names are operator-chosen and not enforced unique.
+
+**On-chain semantics** (per watched address):
+
+| `chainStatus` | Meaning | Alert |
+|---------------|---------|-------|
+| `active` | In `Session.Validators` — currently authoring blocks | — |
+| `standby` | Candidate/invulnerable, not in this session's active set (normal rotation) | — |
+| `missing` | Not in validators, candidates or invulnerables — kicked/unbonded | after N consecutive checks |
+| (RPC error) | Endpoint unreachable | no alert (offline counting paused) |
+
+Relay chains (Polkadot/Kusama): the set is era-based and huge (600/700), so addresses there are display-only — `active`/`standby`, no missing-alerts. System parachains: `missing` means your bond left the candidate list — that alerts.
+
+**Incoming transfers (deposits)** — every run also scans the finalized blocks since the previous run (`chains.<label>.lastScannedBlock` in status.json; first run: last 50 blocks) for transfers *to* each watched address: `balances.Transfer` (native KSM/DOT) and, on Asset Hub, `assets.Transferred`/`assets.Issued` for USDT (asset 1984 — override per chain with `"depositAssets": { "Polkadot Asset Hub": [1984] }` in config.json). All hits of one node in one run become a single Telegram message:
+
+```
+Deposit received
+
+ExtraCoin (Polkadot Asset Hub)
+12EXTrrfo9LTbK7ToB5XekXJysjoWCg3SyqgAMaFpXyXHQUF
+USDT 1,500 from 14QKFrBmnhP5xoH1t7nC2q7mssgj671AhzThsGewVj3Ea8Xt (block 23852214)
+DOT 0.1 from 1cG9zmMQZLHgDqnbBG13Pt2Df6PHmBNqG8EYUXQn9EdWa9j (block 23852545)
+```
+
+Reward payouts are not `Transfer` events and stay silent. The scan reads raw `System.Events` bytes and matches the pallet/variant index bytes (verified against chain metadata spec 2006000: Balances = 10, Assets = 50); after a runtime upgrade that reorders pallets it keeps running but matches nothing — `depositScan.nativePatterns` in status.json holds the raw pattern count per window (0 across hundreds of blocks on a busy chain = index changed). Knobs: `DEPOSIT_SCAN_FIRST` (50), `DEPOSIT_SCAN_MAX` (2000), `DEPOSIT_SCAN_BUDGET_MS` (150000), `TELEGRAM_DRY_RUN=1` (print alerts instead of sending). Detection latency = cron interval (2 h at `7 */2 * * *`).
+
+## Dashboard
+
+- **Watched collators** — one card per configured node. The colored left edge shows the relay (purple = Polkadot, orange = Kusama, grey = other) and a vertical label with the chain name, relay prefix stripped: a Polkadot Bulletin card says **bulletin**, Kusama People says **people**, a relay itself says **polkadot**/**kusama**. Each card shows best/finalized block, peers, TtPB, average upload/download, state cache size, client version, uptime, consecutive-offline count and a best-block history sparkline.
+- **All nodes on telemetry** — per chain: every node currently visible on telemetry, with block lag vs. chain best, one "Show all N nodes" toggle per chain. Hover a truncated PeerID to see the full one — the easiest way to find PeerIDs of nodes you want to watch.
+- Cards sort offline/stale/error first, then by chain. The banner at the top lists offline nodes; if the telemetry feed itself is down, it says so and offline detection pauses.
+
+## Adding nodes
+
+Add entries to the `NODES_CONFIG` secret (or `config.json`). Any chain visible on [telemetry.polkadot.io](https://telemetry.polkadot.io/) works — the chain registry is discovered live every run, so new chains are picked up automatically. Polkadot- and Kusama-side chains are equally supported.
+
+**Where to get the PeerID:**
+
+| Source | How |
+|--------|-----|
+| On the node itself | `journalctl -u <service> -b \| grep "Local node identity"` (or docker logs) |
+| Telemetry dashboard | Chain section → "Show all nodes" → hover the truncated PeerID for the full one |
+| status.json | `chains.<label>.nodesTable[].peerId` (full value; only the watched-node section truncates) |
+
+**Chain label resolution**: `chain` is matched against the live telemetry registry — exact label first (e.g. `"Polkadot Bulletin"`), then unique substring (`"people kusama"`, `"asset hub"`). A raw genesis hash (`0x…`, 64 hex chars) also works. Ambiguous substrings (e.g. just `"people"` when several People chains exist) fail loudly with `error` instead of silently matching the wrong chain.
+
+**Name matching** (`name` instead of `peerId`): exact case-insensitive display-name match, falling back to substring if exactly one node matches. Ambiguity → `error`. Names are operator-chosen; PeerID is safer.
+
+## Quick start
+
+### 1. Fork this repo
+
+### 2. Add GitHub Secrets
+
+Go to **Settings → Secrets and variables → Actions** and add these repository secrets:
+
+| Secret | Required | Example value |
+|--------|----------|---------------|
+| `NODES_CONFIG` | **Yes** | See below |
+| `TELEGRAM_BOT_TOKEN` | Optional | `123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11` |
+| `TELEGRAM_CHAT_ID` | Optional (but required if token is set) | `123456789` or `123456789,987654321` |
+
+#### `NODES_CONFIG` format
+
+```json
+{
+  "nodes": [
+    {
+      "chain": "Polkadot Bulletin",
+      "peerId": "12D3KooWMc7ZJ6JGiehG1H45JL69QTPivEBnzm8LihkEEFjYMRnr",
+      "label": "ExtraCoin"
+    },
+    {
+      "chain": "Kusama People",
+      "name": "ExtraCoin",
+      "label": "ExtraCoin (People)"
+    },
+    {
+      "chain": "Polkadot Asset Hub",
+      "address": "15oF4uVJwmo4TdGW7VfQxNLavjCXviqxT9S1MgbjMNHr6Sp5",
+      "label": "My AH collator (by address)"
+    }
+  ],
+  "consecutiveOfflineChecksBeforeAlert": 2
+}
+```
+
+- `chain` — telemetry chain label (exact, unique substring, or genesis hash)
+- `peerId` — recommended for telemetry, stable across node restarts
+- `name` — alternative telemetry matcher: exact case-insensitive display name; falls back to substring if exactly one node matches
+- `address` — SS58 address (any prefix — Kusama `C…`/`F…`/`G…`/`H…` and Polkadot `1…`/`5…` styles both work; decoded and matched by the raw account). Can be combined with `peerId`/`name` in one entry for full visibility, or used alone
+- `label` — what the dashboard card shows
+- `consecutiveOfflineChecksBeforeAlert` — default 1: alert fires on the first missed check, so max latency = one schedule interval (2 h). Raise it to damp single-run hiccups (e.g. telemetry restarts).
+
+#### Getting Telegram credentials
+
+1. **Create bot**: Message [@BotFather](https://t.me/botfather) → `/newbot` → follow prompts → copy the token
+2. **Set bot profile pic** (optional): `/setuserpic` → upload `telegramBotProfilePic.png` from this repo
+3. **Get your chat ID**: send any message to your bot, then open `https://api.telegram.org/botYOUR_TOKEN/getUpdates` and look for `"chat":{"id":123456789`
+
+### 3. Enable GitHub Pages
+
+**Settings → Pages** → Source: **Deploy from a branch** → Branch: `main`, folder: `/ (root)`
+
+Dashboard: `https://YOUR_USERNAME.github.io/bulletin-collator-monitor/`
+
+### 4. Trigger first run
+
+**Actions → Collator monitor → Run workflow**
+
+## GitHub Actions usage
+
+The scheduled workflow runs **every 2 hours** (12 runs/day, ~6 min each ≈ 72 min of Actions time per day — far below any free-tier limit). One run covers **all** configured chains and nodes: the checker opens one telemetry session per chain in parallel, so adding more nodes/chains does not add runs or minutes.
+
+- To change the cadence: edit `.github/workflows/monitor.yml` (`schedule → cron`, currently `7 */2 * * *` — minute 7 avoids the top-of-hour rush on shared runners).
+- `status.json` commits use `[skip ci]`, so they never trigger additional runs.
+- Alert latency = schedule × `consecutiveOfflineChecksBeforeAlert` (default 1 × 2 h = 2 h).
+
+## Stable release notifier
+
+GitHub's own "Releases" watch cannot exclude pre-releases, and several chain repos publish runtime-only or crates-only releases as ordinary releases. A second workflow (`.github/workflows/release-notifier.yml`, every 15 minutes) therefore polls the GitHub API itself:
+
+- `release-sources.json` lists the repos to watch and, per repo, the asset name(s) that make a release a *node binary release* (regex per asset).
+- A release alerts only if it is `prerelease=false`, `draft=false`, carries a matching asset and is newer than the per-repo watermark in `release-notifier-state.json`. Pre-releases, runtime-only WASM releases and crates-only patches stay silent.
+- Releases younger than 10 minutes are ignored (assets may still be uploading); asset-less stable releases hold the watermark for 6 hours before being skipped.
+- Telegram failure or GitHub API error: the run fails, you get a failure ping with the run URL, nothing is marked as sent and the next run retries.
+- The first run seeds the watermarks silently. **Actions → Release notifier → Run workflow** with `test_message` checked sends a Telegram test message and then runs the normal check.
+
+To avoid double notifications, set the GitHub watch of the listed repos to **Participate and @mentions** (repo → **Watch** → **Participate and @mentions**). Cost: 96 short runs per day, roughly 30 minutes of Actions time.
+
+## Files
+
+| File | Purpose |
+|------|---------|
+| `config.json` | Template only. Real config comes from `NODES_CONFIG` secret. |
+| `status.json` | Auto-updated by CI. PeerIDs are truncated for privacy. |
+| `index.html` | Dashboard. Fetches `status.json` every 5 min. |
+| `scripts/check.mjs` | Node.js checker. Runs in GitHub Actions. No dependencies. |
+| `rpcUrls` (config) | Per-chain RPC endpoints. Defaults: Polkadot, Kusama, both Asset Hubs, both People, both Coretime chains. Bulletin has no public RPC — telemetry-only there. |
+| `.github/workflows/monitor.yml` | Cron schedule + git-push logic. |
+| `scripts/release_notifier.py` | Stable-release poller: asset-aware per-repo check, Telegram alert, watermark state. |
+| `release-sources.json` | Repos and asset patterns watched by the release notifier. |
+| `release-notifier-state.json` | Auto-updated by CI. Per-repo watermark of the last processed release. |
+| `.github/workflows/release-notifier.yml` | Release notifier cron (every 15 min) + git-push logic. |
+
+## Local development
+
+```bash
+node scripts/check.mjs        # full run: registry discovery + 5 min listen windows
+DISCOVER_MS=8000 LISTEN_MS=20000 node scripts/check.mjs   # short test run
+NODES_CONFIG="$(cat my-nodes.json)" node scripts/check.mjs # test with your own config
+npx serve . -p 3000           # serve the dashboard locally
+```
+
+No `npm install` needed — the checker uses only Node.js built-ins (Node 22+ has native `WebSocket`; the workflow pins Node 22).
