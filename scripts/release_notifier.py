@@ -62,8 +62,12 @@ def telegram_send(token, chat_id, text):
     }).encode()
     req = urllib.request.Request(
         "https://api.telegram.org/bot%s/sendMessage" % token, data=data)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        body = json.load(resp)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            body = json.load(resp)
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:300]
+        raise RuntimeError("telegram HTTP %s: %s" % (exc.code, detail))
     if not body.get("ok"):
         raise RuntimeError("telegram returned ok=false: %s" % body)
     return body.get("result", {}).get("message_id")
