@@ -745,13 +745,16 @@ async function main() {
       if (!telOk) statusText = 'error';
       else if (snap && snap.stale) statusText = 'stale';
       else if (snap) statusText = 'online';
-      else if (cfg._raw && chainStatus) statusText = chainStatus === 'active' ? 'online' : 'standby';
       else statusText = 'offline';
     } else {
       statusText = rpcErr ? 'error' : (chainStatus === 'active' ? 'online' : chainStatus === 'missing' ? 'offline' : chainStatus === 'standby' ? 'standby' : 'standby');
     }
 
-    const telemetryOffline = (cfg.peerId || cfg.name) && telOk && !snap && !(cfg._raw && chainStatus);
+    // A peerId/name-configured node that the healthy telemetry feed did not see is OFFLINE,
+    // regardless of on-chain membership: Session.Validators/Invulnerables only prove the
+    // account holds a slot, not that a process is running (People ExtraCoin was dark for 8 days
+    // while 'active (invulnerable)' and no alert ever fired).
+    const telemetryOffline = (cfg.peerId || cfg.name) && telOk && !snap;
     const consecutiveOffline = telemetryOffline ? (p.consecutiveOffline ?? 0) + 1 : 0;
     const wasAlertedOffline = p.alertedOffline ?? false;
     const triggerOfflineAlert = telemetryOffline && consecutiveOffline >= threshold && !wasAlertedOffline;
@@ -769,7 +772,7 @@ async function main() {
     console.log(`\n  ${displayLabel}${chainLabel ? ` (${chainLabel})` : ''}: ${statusText}`);
     if (snap) console.log(`    telemetry [${how}]: best=${snap.best} finalized=${snap.finalized ?? '–'} peers=${snap.peers} v${snap.version}`);
     if (telErr) console.log(`    ✗ ${telErr}`);
-    if (telemetryOffline && !cfg._raw) console.log(`    Offline for ${consecutiveOffline}/${threshold} consecutive checks.`);
+    if (telemetryOffline) console.log(`    Offline for ${consecutiveOffline}/${threshold} consecutive checks.`);
     if (rpcErr) console.log(`    ✗ on-chain: ${rpcErr}`);
     if (chainStatus) console.log(`    on-chain: ${chainStatus}${invulnerable ? ' (invulnerable)' : ''}${deposit != null ? ` deposit=${deposit}` : ''}`);
     if (authorship) console.log(`    authorship: ${authorship.authored}/${authorship.window} blocks in window${authorship.lastAuthoredBlock !== null ? `, last own #${authorship.lastAuthoredBlock} (${authorship.headBlock - authorship.lastAuthoredBlock} back)` : ' (none attributed)'}`);
